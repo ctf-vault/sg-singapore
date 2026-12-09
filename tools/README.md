@@ -25,7 +25,7 @@ whose sum equals `challenge_count`. Each edition may also carry `rounds`; a roun
 
 ## Fetch challenges
 
-`fetch.py` searches and downloads challenges from a HunterGround country archive. It reads `index/index.json` instead of walking the archive tree.
+`fetch.py` searches and downloads challenges from a ctf-vault country archive. It reads `index/index.json` instead of walking the archive tree.
 
 ```bash
 python3 tools/fetch.py search --archive ID cars
