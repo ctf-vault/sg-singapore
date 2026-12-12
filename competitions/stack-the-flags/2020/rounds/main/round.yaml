@@ -1,0 +1,27 @@
+schema_version: "1.0"
+id: main
+competition_id: stack-the-flags
+edition_year: 2020
+division_id: null
+name: Main CTF
+original_name: STACK the Flags 2020
+sequence: 1
+type: other
+delivery: online
+description: 48-hour online jeopardy-style Capture-the-Flag competition.
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: "GovTech TechNews: Over 1,400 registered for GovTech’s first ever STACK the Flags cybersecurity competition"
+    url: https://www.tech.gov.sg/technews/capture-the-flag-competition
+    type: organizer_announcement
+    accessed: "2026-12-12"
+verification: corroborated
+notes: >-
+  Single-stage event; round type set to other per archive convention. GovTech
+  reports a 48-hour early-December 2020 window, but exact dates/times were not
+  confirmed during this review.

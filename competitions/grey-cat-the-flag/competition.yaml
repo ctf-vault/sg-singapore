@@ -1,0 +1,31 @@
+schema_version: "1.0"
+id: grey-cat-the-flag
+name: Grey Cat The Flag
+country: "SG"
+organizer:
+  name: NUS Greyhats
+  website: https://nusgreyhats.org
+website: https://ctf.nusgreyhats.org
+description: >-
+  Grey Cat The Flag is an annual Capture-the-Flag competition hosted by NUS
+  Greyhats, with support from the National Cybersecurity R&D Lab (NCL).
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+    - jeopardy
+status: active
+verification: verified
+references:
+  - title: Grey Cat The Flag
+    url: https://ctf.nusgreyhats.org/
+    type: official_website
+    accessed: "2026-12-12"
+  - title: NUS Greyhats
+    url: https://nusgreyhats.org/
+    type: official_website
+    accessed: "2026-12-12"
+notes: >-
+  Official site confirms NUS Greyhats as host and NCL support. Past winners on
+  the official site evidence 2022-2025 editions; edition-level details were added
+  only where directly evidenced.

@@ -1,0 +1,29 @@
+schema_version: "1.0"
+id: major
+competition_id: cyber-league
+edition_year: 2026
+division_id: null
+name: Major
+original_name: null
+sequence: 1
+type: qualification
+delivery: online
+description: >-
+  24-hour Jeopardy-style CTF qualifier; teams collate points to climb the
+  standings.
+dates:
+  start: "2026-09-19"
+  end: "2026-09-20"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: Cyber League (official site)
+    url: https://cyberleague.co/
+    type: official_website
+    accessed: "2026-12-13"
+verification: corroborated
+notes: >-
+  Official site states "Major 19 September 2026, Saturday" and describes it as
+  a 24-hour Jeopardy-style CTF. End date inferred as next day based on 24-hour
+  description; exact end time not confirmed.

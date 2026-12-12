@@ -1,0 +1,27 @@
+schema_version: "1.0"
+id: stack-the-flags-2022
+competition_id: stack-the-flags
+year: 2022
+name: STACK the Flags 2022
+status: completed
+verification: verified
+dates:
+  start: "2022-12-02"
+  end: "2022-12-04"
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: "GovTech TechNews: Jaga the STACK – GovTech’s cybersecurity competition is back and bigger than ever!"
+    url: https://www.tech.gov.sg/technews/jaga-the-stack
+    type: organizer_announcement
+    accessed: "2026-12-12"
+  - title: STACK The Flags 2022 Open (CTFtime)
+    url: https://ctftime.org/event/1802
+    type: other
+    accessed: "2026-12-12"
+challenge_materials_imported: false
+notes: >-
+  GovTech TechNews states STACK the Flags 2022 commenced in December after STACK
+  the Codes. CTFtime records STACK The Flags 2022 Open as 2022-12-02 13:00 UTC
+  to 2022-12-04 13:00 UTC (online, jeopardy), organised by GovTech CSG.

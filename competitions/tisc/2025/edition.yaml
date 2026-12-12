@@ -1,0 +1,25 @@
+schema_version: "1.0"
+id: tisc-2025
+competition_id: tisc
+year: 2025
+name: TISC 2025
+status: completed
+verification: verified
+dates:
+  start: "2025-09-12"
+  end: "2025-09-28"
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: TISC 2025 - CSIT
+    url: https://www.csit.gov.sg/events/tisc/tisc-2025
+    type: official_website
+    accessed: "2026-12-12"
+  - title: TISC - CSIT
+    url: https://www.csit.gov.sg/events/tisc
+    type: official_website
+    accessed: "2026-12-12"
+challenge_materials_imported: false
+notes: >-
+  Dates taken from the official CSIT TISC 2025 page (SGT).

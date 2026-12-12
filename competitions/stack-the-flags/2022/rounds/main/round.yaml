@@ -1,0 +1,31 @@
+schema_version: "1.0"
+id: main
+competition_id: stack-the-flags
+edition_year: 2022
+division_id: null
+name: Main CTF
+original_name: STACK The Flags 2022 Open
+sequence: 1
+type: other
+delivery: online
+description: 48-hour online jeopardy-style Capture-the-Flag competition.
+dates:
+  start: "2022-12-02"
+  end: "2022-12-04"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: STACK The Flags 2022 Open (CTFtime)
+    url: https://ctftime.org/event/1802
+    type: other
+    accessed: "2026-12-12"
+  - title: "GovTech TechNews: Jaga the STACK – GovTech’s cybersecurity competition is back and bigger than ever!"
+    url: https://www.tech.gov.sg/technews/jaga-the-stack
+    type: organizer_announcement
+    accessed: "2026-12-12"
+verification: verified
+notes: >-
+  CTFtime provides the exact 48-hour window (UTC). GovTech also ran separate
+  Uni&Poly/JC-IP-ITE categories in 2022 per CTFtime; those category splits are
+  not modeled as divisions here pending official structure confirmation.

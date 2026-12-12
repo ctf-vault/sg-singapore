@@ -1,0 +1,25 @@
+schema_version: "1.0"
+id: main
+competition_id: standcon-ctf
+edition_year: 2022
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: "2022-06-18"
+  end: "2022-06-19"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: STANDCON CTF 2022 (CTFtime)
+    url: https://ctftime.org/event/1654
+    type: other
+    accessed: "2026-12-13"
+verification: corroborated
+notes: >-
+  Single-stage event as represented by CTFtime; round modeled as main.

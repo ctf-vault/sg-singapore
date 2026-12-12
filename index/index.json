@@ -1,4 +1,287 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [],
+      "id": "brainhack-cddc",
+      "name": "BrainHack Cyber Defenders Discovery Camp (CDDC)",
+      "path": "competitions/brainhack-cddc"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CrossCTF 2018",
+          "path": "competitions/crossctf/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/crossctf/2018/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifier",
+              "path": "competitions/crossctf/2018/rounds/qualification"
+            }
+          ],
+          "year": 2018
+        }
+      ],
+      "id": "crossctf",
+      "name": "CrossCTF",
+      "path": "competitions/crossctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Cyber League Season 3",
+          "path": "competitions/cyber-league/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "grand-finals",
+              "name": "Grand Finals",
+              "path": "competitions/cyber-league/2026/rounds/grand-finals"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "major",
+              "name": "Major",
+              "path": "competitions/cyber-league/2026/rounds/major"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "playoff",
+              "name": "Playoff",
+              "path": "competitions/cyber-league/2026/rounds/playoff"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "cyber-league",
+      "name": "Cyber League",
+      "path": "competitions/cyber-league"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Grey Cat The Flag 2022",
+          "path": "competitions/grey-cat-the-flag/2022",
+          "rounds": [],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "Grey Cat The Flag 2023",
+          "path": "competitions/grey-cat-the-flag/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Grey Cat The Flag 2024",
+          "path": "competitions/grey-cat-the-flag/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Grey Cat The Flag 2025",
+          "path": "competitions/grey-cat-the-flag/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "Grey Cat The Flag 2026",
+          "path": "competitions/grey-cat-the-flag/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "finals",
+              "name": "Finals",
+              "path": "competitions/grey-cat-the-flag/2026/rounds/finals"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualifiers",
+              "name": "Qualifiers",
+              "path": "competitions/grey-cat-the-flag/2026/rounds/qualifiers"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "grey-cat-the-flag",
+      "name": "Grey Cat The Flag",
+      "path": "competitions/grey-cat-the-flag"
+    },
+    {
+      "editions": [],
+      "id": "lag-and-crash",
+      "name": "Lag and Crash",
+      "path": "competitions/lag-and-crash"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "SEETF 2022",
+          "path": "competitions/seetf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/seetf/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "SEETF 2023",
+          "path": "competitions/seetf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/seetf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        }
+      ],
+      "id": "seetf",
+      "name": "SEETF",
+      "path": "competitions/seetf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "STACK the Flags 2020",
+          "path": "competitions/stack-the-flags/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main CTF",
+              "path": "competitions/stack-the-flags/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "STACK the Flags 2022",
+          "path": "competitions/stack-the-flags/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main CTF",
+              "path": "competitions/stack-the-flags/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        }
+      ],
+      "id": "stack-the-flags",
+      "name": "STACK the Flags",
+      "path": "competitions/stack-the-flags"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "STANDCON CTF 2022",
+          "path": "competitions/standcon-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/standcon-ctf/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        }
+      ],
+      "id": "standcon-ctf",
+      "name": "STANDCON CTF",
+      "path": "competitions/standcon-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "TISC 2024",
+          "path": "competitions/tisc/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main Challenge",
+              "path": "competitions/tisc/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "TISC 2025",
+          "path": "competitions/tisc/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main Challenge",
+              "path": "competitions/tisc/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "TISC 2026",
+          "path": "competitions/tisc/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main Challenge",
+              "path": "competitions/tisc/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "tisc",
+      "name": "TISC",
+      "path": "competitions/tisc"
+    }
+  ],
   "schema_version": "1.0"
 }

@@ -1,0 +1,31 @@
+schema_version: "1.0"
+id: brainhack-cddc
+name: BrainHack Cyber Defenders Discovery Camp (CDDC)
+country: "SG"
+organizer:
+  name: Defence Science and Technology Agency (DSTA)
+  website: https://www.dsta.gov.sg/
+website: https://www.dsta.gov.sg/brainhack
+description: >-
+  Cyber Defenders Discovery Camp (CDDC) is a Capture The Flag competition held
+  as part of DSTA BrainHack in Singapore, focused on cybersecurity skills and
+  defence-themed challenges.
+metadata:
+  established_year: null
+  recurring: true
+  formats:
+    - jeopardy
+status: active
+verification: needs_scope_review
+references:
+  - title: DSTA BrainHack
+    url: https://www.dsta.gov.sg/brainhack
+    type: official_website
+    accessed: "2026-12-13"
+  - title: DSTA BrainHack 2025 news (CNA)
+    url: https://www.channelnewsasia.com/watch/dsta-brainhack-2025-record-4300-students-join-nationwide-cybersecurity-competition-5178041
+    type: other
+    accessed: "2026-12-13"
+notes: >-
+  DSTA BrainHack is the umbrella programme; CDDC is the CTF component. The canonical competition identity (BrainHack CDDC vs CDDC) and
+  full edition history need confirmation from official DSTA records before adding editions.

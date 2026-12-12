@@ -1,5 +1,159 @@
-# Registry of upstream repositories and archives.
-# Copy items from templates/archive.yaml into repositories.
-# A registry entry is not permission to redistribute its contents.
 schema_version: "1.0"
-repositories: []
+repositories:
+  - schema_version: "1.0"
+    id: csit-tisc-website
+    name: TISC (CSIT official website)
+    source:
+      type: website
+      url: https://www.csit.gov.sg/events/tisc
+      owner: null
+      repository: null
+      branch: null
+      commit: null
+      path: null
+    maintainer:
+      type: organization
+      name: Centre for Strategic Infocomm Technologies (CSIT)
+      url: https://www.csit.gov.sg
+    competition_id: tisc
+    edition_year: null
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-12"
+    content_types:
+      - website
+      - results
+      - announcements
+    challenge_count: null
+    categories: []
+    verification:
+      status: verified
+      last_checked: "2026-12-12"
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+      - title: TISC - CSIT
+        url: https://www.csit.gov.sg/events/tisc
+        type: official_website
+        accessed: "2026-12-12"
+    notes: Official event page used for TISC competition/edition metadata.
+
+  - schema_version: "1.0"
+    id: grey-cat-the-flag-website
+    name: Grey Cat The Flag (official website)
+    source:
+      type: website
+      url: https://ctf.nusgreyhats.org/
+      owner: null
+      repository: null
+      branch: null
+      commit: null
+      path: null
+    maintainer:
+      type: organization
+      name: NUS Greyhats
+      url: https://nusgreyhats.org
+    competition_id: grey-cat-the-flag
+    edition_year: null
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-12"
+    content_types:
+      - website
+      - announcements
+    challenge_count: null
+    categories: []
+    verification:
+      status: verified
+      last_checked: "2026-12-12"
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+      - title: Grey Cat The Flag
+        url: https://ctf.nusgreyhats.org/
+        type: official_website
+        accessed: "2026-12-12"
+    notes: Official event site used for Grey Cat The Flag metadata.
+
+  - schema_version: "1.0"
+    id: crossctf-2018-website
+    name: CrossCTF 2018 (official website)
+    source:
+      type: website
+      url: https://crossctf.github.io/
+      owner: crossctf
+      repository: crossctf.github.io
+      branch: null
+      commit: null
+      path: null
+    maintainer:
+      type: organization
+      name: NTU OffSec
+      url: https://crossctf.github.io/
+    competition_id: crossctf
+    edition_year: 2018
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-12"
+    content_types:
+      - website
+      - announcements
+    challenge_count: null
+    categories: []
+    verification:
+      status: verified
+      last_checked: "2026-12-12"
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+      - title: CrossCTF 2018
+        url: https://crossctf.github.io/
+        type: official_website
+        accessed: "2026-12-12"
+    notes: Official CrossCTF 2018 site used for metadata.
+
+  - schema_version: "1.0"
+    id: stack-the-flags-ctftech-website
+    name: STACK the Flags (official website)
+    source:
+      type: website
+      url: https://ctf.tech.gov.sg
+      owner: null
+      repository: null
+      branch: null
+      commit: null
+      path: null
+    maintainer:
+      type: organization
+      name: GovTech Cyber Security Group
+      url: https://www.tech.gov.sg
+    competition_id: stack-the-flags
+    edition_year: null
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-12"
+    content_types:
+      - website
+    challenge_count: null
+    categories: []
+    verification:
+      status: unavailable
+      last_checked: "2026-12-12"
+    licensing:
+      declared_license: null
+      redistribution: unknown
+    references:
+      - title: STACK the Flags
+        url: https://ctf.tech.gov.sg
+        type: official_website
+        accessed: "2026-12-12"
+    notes: >-
+      Domain was not resolvable during this review; kept as a known official
+      reference from GovTech/CTFtime sources.

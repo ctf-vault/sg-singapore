@@ -1,0 +1,28 @@
+schema_version: "1.0"
+id: stack-the-flags-2020
+competition_id: stack-the-flags
+year: 2020
+name: STACK the Flags 2020
+status: completed
+verification: verified
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: "GovTech TechNews: Over 1,400 registered for GovTech’s first ever STACK the Flags cybersecurity competition"
+    url: https://www.tech.gov.sg/technews/capture-the-flag-competition
+    type: organizer_announcement
+    accessed: "2026-12-12"
+  - title: STACK the Flags 2020 (GovTech Developer Portal)
+    url: https://developer.tech.gov.sg/communities/events/conferences/stack-the-flags-2020/overview.html
+    type: official_website
+    accessed: "2026-12-12"
+challenge_materials_imported: false
+notes: >-
+  GovTech TechNews reports a 48-hour online jeopardy-style CTF held over an early
+  December 2020 period, organised by GovTech Cyber Security Group, with over
+  1,400 participants. Exact dates/times were not confirmed from the cited pages
+  during this review.

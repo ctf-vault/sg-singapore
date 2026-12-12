@@ -1,0 +1,38 @@
+schema_version: "1.0"
+id: cyber-league
+name: Cyber League
+country: "SG"
+organizer:
+  name: N0H4TS / Div0-N0H4TS
+  website: https://n0h4ts.com/
+website: https://cyberleague.co/
+description: >-
+  Cyber League is a Singapore-based cybersecurity Capture The Flag league
+  fronted by N0H4TS / Div0-N0H4TS, featuring multi-stage competition rounds
+  including a Major qualifier, playoffs, and grand finals.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+    - jeopardy
+status: active
+verification: corroborated
+references:
+  - title: Cyber League (official site)
+    url: https://cyberleague.co/
+    type: official_website
+    accessed: "2026-12-13"
+  - title: About Cyber League
+    url: https://cyberleague.co/about-cyber-league/
+    type: official_website
+    accessed: "2026-12-13"
+  - title: N0H4TS
+    url: https://n0h4ts.com/
+    type: other
+    accessed: "2026-12-13"
+notes: >-
+  Official site states Cyber League was pioneered in 2020 and is fronted by
+  N0H4TS / Div0-N0H4TS. Season pages confirm Season #01 and Season #02
+  completed, and Season #03 was announced for 2026. Per-season CTF edition
+  records require confirmation of canonical edition naming and dates before
+  being added.

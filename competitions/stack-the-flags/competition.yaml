@@ -1,0 +1,39 @@
+schema_version: "1.0"
+id: stack-the-flags
+name: STACK the Flags
+country: "SG"
+organizer:
+  name: GovTech Cyber Security Group
+  website: https://www.tech.gov.sg
+website: https://ctf.tech.gov.sg
+description: >-
+  STACK the Flags is a Capture-the-Flag competition organised by GovTech's
+  Cyber Security Group (CSG).
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+    - jeopardy
+status: inactive
+verification: verified
+references:
+  - title: STACK the Flags
+    url: https://ctf.tech.gov.sg
+    type: official_website
+    accessed: "2026-12-12"
+  - title: "GovTech TechNews: Over 1,400 registered for GovTech’s first ever STACK the Flags cybersecurity competition"
+    url: https://www.tech.gov.sg/technews/capture-the-flag-competition
+    type: organizer_announcement
+    accessed: "2026-12-12"
+  - title: "GovTech TechNews: Jaga the STACK – GovTech’s cybersecurity competition is back and bigger than ever!"
+    url: https://www.tech.gov.sg/technews/jaga-the-stack
+    type: organizer_announcement
+    accessed: "2026-12-12"
+  - title: Stack The Flags (CTFtime)
+    url: https://ctftime.org/ctf/862
+    type: other
+    accessed: "2026-12-12"
+notes: >-
+  Official ctf.tech.gov.sg domain was not resolvable during this review, but
+  GovTech TechNews articles and CTFtime corroborate GovTech CSG as organiser.
+  Only editions with sufficient public evidence are recorded.

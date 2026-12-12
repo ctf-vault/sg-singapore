@@ -1,0 +1,23 @@
+schema_version: "1.0"
+id: cyber-league-2026
+competition_id: cyber-league
+year: 2026
+name: Cyber League Season 3
+status: unknown
+verification: corroborated
+dates:
+  start: "2026-09-19"
+  end: "2026-10-16"
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: Cyber League (official site)
+    url: https://cyberleague.co/
+    type: official_website
+    accessed: "2026-12-13"
+notes: >-
+  Official site lists Cyber League Season 3 schedule: Major on 2026-09-19,
+  Playoff (onsite) on 2026-10-10, and Grand Finals (onsite) on 2026-10-16.
+  Overall edition status is left unknown because completion was not confirmed
+  during this review.

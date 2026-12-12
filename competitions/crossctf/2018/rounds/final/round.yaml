@@ -1,0 +1,26 @@
+schema_version: "1.0"
+id: final
+competition_id: crossctf
+edition_year: 2018
+division_id: null
+name: Final
+original_name: Final Round
+sequence: 2
+type: final
+delivery: onsite
+description: Onsite final round for CrossCTF 2018.
+dates:
+  start: "2018-06-16"
+  end: "2018-06-17"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: CrossCTF 2018
+    url: https://crossctf.github.io/
+    type: official_website
+    accessed: "2026-12-12"
+verification: verified
+notes: >-
+  Official site states final round on 16-17 June 2018 at SgInnovate's BASH @
+  One-north (24-hour CTF duration within the event).

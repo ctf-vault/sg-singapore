@@ -1,0 +1,28 @@
+schema_version: "1.0"
+id: crossctf
+name: CrossCTF
+country: "SG"
+organizer:
+  name: NTU OffSec (in collaboration with NUS Greyhats and SMU Whitehats)
+  website: https://crossctf.github.io/
+website: https://crossctf.github.io/
+description: >-
+  CrossCTF is a Singapore inter-school cybersecurity Capture-the-Flag
+  competition organized by NTU with collaboration from NUS Greyhats and SMU
+  Whitehats.
+metadata:
+  established_year: 2018
+  recurring: null
+  formats:
+    - jeopardy
+status: inactive
+verification: verified
+references:
+  - title: CrossCTF 2018
+    url: https://crossctf.github.io/
+    type: official_website
+    accessed: "2026-12-12"
+notes: >-
+  Official 2018 site confirms NTU organizer and NUS Greyhats/SMU Whitehats
+  collaboration. Only the 2018 edition was confirmed from the official site
+  during this review; recurrence/other years left unrecorded.

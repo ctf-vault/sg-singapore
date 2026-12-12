@@ -1,0 +1,25 @@
+schema_version: "1.0"
+id: tisc-2026
+competition_id: tisc
+year: 2026
+name: TISC 2026
+status: planned
+verification: verified
+dates:
+  start: "2026-09-11"
+  end: "2026-09-20"
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: TISC 2026 - CSIT
+    url: https://www.csit.gov.sg/events/tisc/tisc-2026
+    type: official_website
+    accessed: "2026-12-12"
+  - title: TISC - CSIT
+    url: https://www.csit.gov.sg/events/tisc
+    type: official_website
+    accessed: "2026-12-12"
+challenge_materials_imported: false
+notes: >-
+  Dates taken from the official CSIT TISC 2026 page (SGT).

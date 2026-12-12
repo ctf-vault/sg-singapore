@@ -1,0 +1,26 @@
+schema_version: "1.0"
+id: standcon-ctf-2022
+competition_id: standcon-ctf
+year: 2022
+name: STANDCON CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: "2022-06-18"
+  end: "2022-06-19"
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: STANDCON CTF 2022 (CTFtime)
+    url: https://ctftime.org/event/1654
+    type: other
+    accessed: "2026-12-13"
+  - title: STANDCON (official site)
+    url: https://standcon.n0h4ts.com/
+    type: official_website
+    accessed: "2026-12-13"
+challenge_materials_imported: false
+notes: >-
+  CTFtime lists STANDCON CTF 2022 as an online jeopardy event organised by
+  N0H4TS, running 2022-06-18 02:00 UTC to 2022-06-19 02:00 UTC.

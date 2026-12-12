@@ -1,0 +1,26 @@
+schema_version: "1.0"
+id: qualification
+competition_id: crossctf
+edition_year: 2018
+division_id: null
+name: Qualifier
+original_name: Qualifier Round
+sequence: 1
+type: qualification
+delivery: online
+description: Online qualifier round for CrossCTF 2018.
+dates:
+  start: "2018-05-19"
+  end: "2018-05-21"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: CrossCTF 2018
+    url: https://crossctf.github.io/
+    type: official_website
+    accessed: "2026-12-12"
+verification: verified
+notes: >-
+  Official site states qualifier starts 1pm (UTC+08:00) 19 May 2018 and ends 1pm
+  21 May 2018 (48 hours).

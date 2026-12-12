@@ -1,0 +1,27 @@
+schema_version: "1.0"
+id: main
+competition_id: tisc
+edition_year: 2025
+division_id: null
+name: Main Challenge
+original_name: null
+sequence: 1
+type: other
+delivery: online
+description: >-
+  Individual sequential online CTF challenge period as published by CSIT.
+dates:
+  start: "2025-09-12"
+  end: "2025-09-28"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: TISC 2025 - CSIT
+    url: https://www.csit.gov.sg/events/tisc/tisc-2025
+    type: official_website
+    accessed: "2026-12-12"
+verification: verified
+notes: >-
+  TISC is described by CSIT as an individual online sequential CTF; no separate
+  qualifier/final round structure was evidenced on the official page.

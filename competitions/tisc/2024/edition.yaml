@@ -1,0 +1,25 @@
+schema_version: "1.0"
+id: tisc-2024
+competition_id: tisc
+year: 2024
+name: TISC 2024
+status: completed
+verification: verified
+dates:
+  start: "2024-09-13"
+  end: "2024-09-29"
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: TISC 2024 - CSIT
+    url: https://www.csit.gov.sg/events/tisc/tisc-2024
+    type: official_website
+    accessed: "2026-12-12"
+  - title: TISC - CSIT
+    url: https://www.csit.gov.sg/events/tisc
+    type: official_website
+    accessed: "2026-12-12"
+challenge_materials_imported: false
+notes: >-
+  Dates taken from the official CSIT TISC 2024 page (SGT).

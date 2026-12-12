@@ -1,0 +1,39 @@
+schema_version: "1.0"
+id: seetf
+name: SEETF
+country: "SG"
+organizer:
+  name: Social Engineering Experts
+  website: https://seetf.sg/
+website: https://seetf.sg/
+description: >-
+  SEETF is a cybersecurity Capture The Flag competition hosted by Social
+  Engineering Experts, a Singapore-based CTF team/community.
+metadata:
+  established_year: 2022
+  recurring: null
+  formats:
+    - jeopardy
+status: inactive
+verification: corroborated
+references:
+  - title: SEETF (official site)
+    url: https://seetf.sg/
+    type: official_website
+    accessed: "2026-12-13"
+  - title: SEETF 2022 (CTFtime)
+    url: https://ctftime.org/event/1543
+    type: other
+    accessed: "2026-12-13"
+  - title: SEETF 2023 (CTFtime)
+    url: https://ctftime.org/event/1828
+    type: other
+    accessed: "2026-12-13"
+  - title: Social Engineering Experts (GitHub)
+    url: https://github.com/Social-Engineering-Experts
+    type: other
+    accessed: "2026-12-13"
+notes: >-
+  CTFtime and official repositories confirm SEETF 2022 and SEETF 2023 were
+  hosted by Social Engineering Experts. The organiser is a Singapore-based
+  team/community; organiser legal entity details are not recorded.

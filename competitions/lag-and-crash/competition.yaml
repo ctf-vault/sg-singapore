@@ -1,0 +1,34 @@
+schema_version: "1.0"
+id: lag-and-crash
+name: Lag and Crash
+country: "SG"
+organizer:
+  name: null
+  website: null
+website: https://lagncra.sh/
+description: >-
+  Lag and Crash is a Singapore-based Capture The Flag competition for
+  pre-university/polytechnic participants, featuring jeopardy-style qualifiers
+  and finals.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+    - jeopardy
+status: unknown
+verification: needs_scope_review
+references:
+  - title: Lag and Crash (official site)
+    url: https://lagncra.sh/
+    type: official_website
+    accessed: "2026-12-13"
+  - title: Lag & Crash (YouthTechSG)
+    url: https://www.youthtech.sg/youthevent/youthxskills-ai-monthly-meetup
+    type: other
+    accessed: "2026-12-13"
+notes: >-
+  Official site confirms Lag and Crash as a Singapore inter-polytechnic
+  cybersecurity competition with jeopardy qualifiers and King of the Hill
+  finals (as of the 6.0 site). Organiser identity and edition history were not
+  confirmed from an official organiser page during this review; do not assume
+  NUS Greyhats without evidence.

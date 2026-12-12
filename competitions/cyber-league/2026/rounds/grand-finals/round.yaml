@@ -1,0 +1,25 @@
+schema_version: "1.0"
+id: grand-finals
+competition_id: cyber-league
+edition_year: 2026
+division_id: null
+name: Grand Finals
+original_name: null
+sequence: 3
+type: final
+delivery: onsite
+description: >-
+  The final two teams go head-to-head live onsite to be crowned Season champion.
+dates:
+  start: "2026-10-16"
+  end: "2026-10-16"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: Cyber League (official site)
+    url: https://cyberleague.co/
+    type: official_website
+    accessed: "2026-12-13"
+verification: corroborated
+notes: null

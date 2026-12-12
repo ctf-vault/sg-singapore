@@ -1,0 +1,26 @@
+schema_version: "1.0"
+id: playoff
+competition_id: cyber-league
+edition_year: 2026
+division_id: null
+name: Playoff
+original_name: null
+sequence: 2
+type: semifinal
+delivery: onsite
+description: >-
+  Top teams from the Major face off in a Scrutineering round to earn a place in
+  the Finals.
+dates:
+  start: "2026-10-10"
+  end: "2026-10-10"
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+  - title: Cyber League (official site)
+    url: https://cyberleague.co/
+    type: official_website
+    accessed: "2026-12-13"
+verification: corroborated
+notes: null

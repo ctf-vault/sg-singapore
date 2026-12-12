@@ -1,0 +1,26 @@
+schema_version: "1.0"
+id: seetf-2023
+competition_id: seetf
+year: 2023
+name: SEETF 2023
+status: completed
+verification: corroborated
+dates:
+  start: "2023-06-10"
+  end: "2023-06-12"
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+  - title: SEETF 2023 (CTFtime)
+    url: https://ctftime.org/event/1828
+    type: other
+    accessed: "2026-12-13"
+  - title: SEETF 2023 Public Repository
+    url: https://github.com/Social-Engineering-Experts/SEETF-2023-Public
+    type: official_repository
+    accessed: "2026-12-13"
+challenge_materials_imported: false
+notes: >-
+  CTFtime lists SEETF 2023 as an online jeopardy event organised by Social
+  Engineering Experts, 2023-06-10 02:00 UTC to 2023-06-12 02:00 UTC.

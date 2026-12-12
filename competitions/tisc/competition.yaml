@@ -1,0 +1,31 @@
+schema_version: "1.0"
+id: tisc
+name: TISC
+country: "SG"
+organizer:
+  name: Centre for Strategic Infocomm Technologies (CSIT)
+  website: https://www.csit.gov.sg
+website: https://www.csit.gov.sg/events/tisc
+description: >-
+  The InfoSecurity Challenge (TISC) is an individual online Capture-the-Flag
+  competition organised by CSIT, featuring sequential cybersecurity challenges.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+    - jeopardy
+status: active
+verification: verified
+references:
+  - title: TISC - CSIT
+    url: https://www.csit.gov.sg/events/tisc
+    type: official_website
+    accessed: "2026-12-12"
+  - title: TISC FAQ
+    url: https://go.gov.sg/tisc-faq
+    type: official_website
+    accessed: "2026-12-12"
+notes: >-
+  CSIT states TISC has been organised since 2020. Official per-year pages were
+  confirmed for 2024-2026; earlier year pages were not accessible during this
+  review, so only confirmed editions are recorded.
