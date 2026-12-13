@@ -1,4 +1,4 @@
-schema_version: "1.0"
+schema_version: '1.0'
 id: seetf-2022
 competition_id: seetf
 year: 2022
@@ -6,21 +6,19 @@ name: SEETF 2022
 status: completed
 verification: corroborated
 dates:
-  start: "2022-06-03"
-  end: "2022-06-05"
+  start: '2022-06-03'
+  end: '2022-06-05'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 32
 references:
-  - title: SEETF 2022 (CTFtime)
-    url: https://ctftime.org/event/1543
-    type: other
-    accessed: "2026-12-13"
-  - title: SEETF 2022 Public Repository
-    url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public
-    type: official_repository
-    accessed: "2026-12-13"
-challenge_materials_imported: false
-notes: >-
-  CTFtime lists SEETF 2022 as an online jeopardy event organised by Social
-  Engineering Experts, 2022-06-03 16:00 UTC to 2022-06-05 16:00 UTC.
+- title: SEETF 2022 (CTFtime)
+  url: https://ctftime.org/event/1543
+  type: other
+  accessed: '2026-12-13'
+- title: SEETF 2022 Public Repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public
+  type: official_repository
+  accessed: '2026-12-13'
+challenge_materials_imported: true
+notes: CTFtime lists SEETF 2022 as an online jeopardy event organised by Social Engineering Experts, 2022-06-03 16:00 UTC to 2022-06-05 16:00 UTC.

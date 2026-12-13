@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: grey-cat-the-flag
+edition_year: 2024
+division_id: null
+name: Qualifiers
+original_name: 2024 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2024-04-20'
+  end: '2024-04-21'
+statistics:
+  challenge_count: 35
+  participant_count: 107
+references:
+- title: CTFtime event 2242
+  url: https://ctftime.org/event/2242/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GreyCatTheFlag/2024/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: Upstream archive also carries a separate 'adventure' track (5 entries) in this directory; they are not counted as jeopardy challenges.

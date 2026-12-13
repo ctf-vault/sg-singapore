@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: lag-and-crash-2026
+competition_id: lag-and-crash
+year: 2026
+name: Lag and Crash 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-03-16'
+  end: '2026-03-17'
+statistics:
+  participant_count: 20
+  challenge_count: 36
+references:
+- title: CTFtime event 3165
+  url: https://ctftime.org/event/3165/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LagNCrash/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

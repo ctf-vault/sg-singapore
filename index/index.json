@@ -77,28 +77,883 @@
           "divisions": [],
           "name": "Grey Cat The Flag 2022",
           "path": "competitions/grey-cat-the-flag/2022",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2022-main-crypto-001",
+                  "name": "Baby",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/crypto/001-baby",
+                  "slug": "001-baby"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2022-main-crypto-002",
+                  "name": "Block",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/crypto/002-block",
+                  "slug": "002-block"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2022-main-crypto-003",
+                  "name": "Catino",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/crypto/003-catino",
+                  "slug": "003-catino"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2022-main-crypto-004",
+                  "name": "Cube",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/crypto/004-cube",
+                  "slug": "004-cube"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2022-main-crypto-005",
+                  "name": "Entry",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/crypto/005-entry",
+                  "slug": "005-entry"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2022-main-crypto-006",
+                  "name": "Equation",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/crypto/006-equation",
+                  "slug": "006-equation"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2022-main-crypto-007",
+                  "name": "Permutation",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/crypto/007-permutation",
+                  "slug": "007-permutation"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2022-main-pwn-001",
+                  "name": "ALU",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/pwn/001-alu",
+                  "slug": "001-alu"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2022-main-pwn-002",
+                  "name": "coopy",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/pwn/002-coopy",
+                  "slug": "002-coopy"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2022-main-pwn-003",
+                  "name": "easyoob",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/pwn/003-easyoob",
+                  "slug": "003-easyoob"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2022-main-pwn-004",
+                  "name": "easyoob2",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/pwn/004-easyoob2",
+                  "slug": "004-easyoob2"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2022-main-pwn-005",
+                  "name": "easyuaf",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/pwn/005-easyuaf",
+                  "slug": "005-easyuaf"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2022-main-rev-001",
+                  "name": "AngryRobot",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/rev/001-angryrobot",
+                  "slug": "001-angryrobot"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2022-main-rev-002",
+                  "name": "MemoryGame1",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/rev/002-memorygame1",
+                  "slug": "002-memorygame1"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2022-main-rev-003",
+                  "name": "MemoryGame2",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/rev/003-memorygame2",
+                  "slug": "003-memorygame2"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2022-main-rev-004",
+                  "name": "Parcel",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/rev/004-parcel",
+                  "slug": "004-parcel"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2022-main-rev-005",
+                  "name": "RuntimeEnvironment1",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/rev/005-runtimeenvironment1",
+                  "slug": "005-runtimeenvironment1"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2022-main-rev-006",
+                  "name": "RuntimeEnvironment2",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/rev/006-runtimeenvironment2",
+                  "slug": "006-runtimeenvironment2"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2022-main-web-001",
+                  "name": "Quotes",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/web/001-quotes",
+                  "slug": "001-quotes"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2022-main-web-002",
+                  "name": "SelNode",
+                  "path": "competitions/grey-cat-the-flag/2022/rounds/main/web/002-selnode",
+                  "slug": "002-selnode"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/grey-cat-the-flag/2022/rounds/main"
+            }
+          ],
           "year": 2022
         },
         {
           "divisions": [],
           "name": "Grey Cat The Flag 2023",
           "path": "competitions/grey-cat-the-flag/2023",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-001",
+                  "name": "Baby_Crypto",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/001-baby-crypto",
+                  "slug": "001-baby-crypto"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-002",
+                  "name": "Encrypt",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/002-encrypt",
+                  "slug": "002-encrypt"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-003",
+                  "name": "EncryptService",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/003-encryptservice",
+                  "slug": "003-encryptservice"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-004",
+                  "name": "Fancy",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/004-fancy",
+                  "slug": "004-fancy"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-005",
+                  "name": "GreyCat_Trial",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/005-greycat-trial",
+                  "slug": "005-greycat-trial"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-006",
+                  "name": "OT",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/006-ot",
+                  "slug": "006-ot"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-007",
+                  "name": "PLCG",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/007-plcg",
+                  "slug": "007-plcg"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-008",
+                  "name": "QRSA",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/008-qrsa",
+                  "slug": "008-qrsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2023-qualification-crypto-009",
+                  "name": "The_Vault",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/crypto/009-the-vault",
+                  "slug": "009-the-vault"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2023-qualification-pwn-001",
+                  "name": "Baby_Pwn",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/pwn/001-baby-pwn",
+                  "slug": "001-baby-pwn"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2023-qualification-pwn-002",
+                  "name": "Easy_Pwn",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/pwn/002-easy-pwn",
+                  "slug": "002-easy-pwn"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2023-qualification-pwn-003",
+                  "name": "MonkeyType",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/pwn/003-monkeytype",
+                  "slug": "003-monkeytype"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2023-qualification-pwn-004",
+                  "name": "ROPV",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/pwn/004-ropv",
+                  "slug": "004-ropv"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2023-qualification-pwn-005",
+                  "name": "Read_me_a_Book",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/pwn/005-read-me-a-book",
+                  "slug": "005-read-me-a-book"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2023-qualification-pwn-006",
+                  "name": "Write_me_a_Book",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/pwn/006-write-me-a-book",
+                  "slug": "006-write-me-a-book"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2023-qualification-pwn-007",
+                  "name": "arraystore",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/pwn/007-arraystore",
+                  "slug": "007-arraystore"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2023-qualification-rev-001",
+                  "name": "ReService",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/rev/001-reservice",
+                  "slug": "001-reservice"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2023-qualification-rev-002",
+                  "name": "Web-Assembly",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/rev/002-web-assembly",
+                  "slug": "002-web-assembly"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2023-qualification-rev-003",
+                  "name": "crackme2",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/rev/003-crackme2",
+                  "slug": "003-crackme2"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2023-qualification-rev-004",
+                  "name": "crackme3",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/rev/004-crackme3",
+                  "slug": "004-crackme3"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2023-qualification-web-001",
+                  "name": "100_Questions",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/web/001-100-questions",
+                  "slug": "001-100-questions"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2023-qualification-web-002",
+                  "name": "Baby_Web",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/web/002-baby-web",
+                  "slug": "002-baby-web"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2023-qualification-web-003",
+                  "name": "Login_Bot",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/web/003-login-bot",
+                  "slug": "003-login-bot"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2023-qualification-web-004",
+                  "name": "Microservices",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/web/004-microservices",
+                  "slug": "004-microservices"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2023-qualification-web-005",
+                  "name": "Microservices_Revenge",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/web/005-microservices-revenge",
+                  "slug": "005-microservices-revenge"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2023-qualification-web-006",
+                  "name": "Sort_It_Out",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/web/006-sort-it-out",
+                  "slug": "006-sort-it-out"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2023-qualification-web-007",
+                  "name": "View_My_Albums",
+                  "path": "competitions/grey-cat-the-flag/2023/rounds/qualification/web/007-view-my-albums",
+                  "slug": "007-view-my-albums"
+                }
+              ],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifiers",
+              "path": "competitions/grey-cat-the-flag/2023/rounds/qualification"
+            }
+          ],
           "year": 2023
         },
         {
           "divisions": [],
           "name": "Grey Cat The Flag 2024",
           "path": "competitions/grey-cat-the-flag/2024",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "adventure",
+                  "id": "grey-cat-the-flag-2024-qualification-adventure-001",
+                  "name": "Achievement_1",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/adventure/001-achievement-1",
+                  "slug": "001-achievement-1"
+                },
+                {
+                  "category": "adventure",
+                  "id": "grey-cat-the-flag-2024-qualification-adventure-002",
+                  "name": "Achievement_2",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/adventure/002-achievement-2",
+                  "slug": "002-achievement-2"
+                },
+                {
+                  "category": "adventure",
+                  "id": "grey-cat-the-flag-2024-qualification-adventure-003",
+                  "name": "Achievement_3",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/adventure/003-achievement-3",
+                  "slug": "003-achievement-3"
+                },
+                {
+                  "category": "adventure",
+                  "id": "grey-cat-the-flag-2024-qualification-adventure-004",
+                  "name": "Timelock",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/adventure/004-timelock",
+                  "slug": "004-timelock"
+                },
+                {
+                  "category": "adventure",
+                  "id": "grey-cat-the-flag-2024-qualification-adventure-005",
+                  "name": "Vault",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/adventure/005-vault",
+                  "slug": "005-vault"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "grey-cat-the-flag-2024-qualification-blockchain-001",
+                  "name": "Escrow",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/blockchain/001-escrow",
+                  "slug": "001-escrow"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "grey-cat-the-flag-2024-qualification-blockchain-002",
+                  "name": "Greyhats_Dollar",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/blockchain/002-greyhats-dollar",
+                  "slug": "002-greyhats-dollar"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "grey-cat-the-flag-2024-qualification-blockchain-003",
+                  "name": "Simple_Amm_Vault",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/blockchain/003-simple-amm-vault",
+                  "slug": "003-simple-amm-vault"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "grey-cat-the-flag-2024-qualification-blockchain-004",
+                  "name": "Voting_Vault",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/blockchain/004-voting-vault",
+                  "slug": "004-voting-vault"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2024-qualification-crypto-001",
+                  "name": "AES",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/crypto/001-aes",
+                  "slug": "001-aes"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2024-qualification-crypto-002",
+                  "name": "Coding",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/crypto/002-coding",
+                  "slug": "002-coding"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2024-qualification-crypto-003",
+                  "name": "Curve",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/crypto/003-curve",
+                  "slug": "003-curve"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2024-qualification-crypto-004",
+                  "name": "Filter_Ciphertext",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/crypto/004-filter-ciphertext",
+                  "slug": "004-filter-ciphertext"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2024-qualification-crypto-005",
+                  "name": "IPFE",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/crypto/005-ipfe",
+                  "slug": "005-ipfe"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2024-qualification-crypto-006",
+                  "name": "PRG",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/crypto/006-prg",
+                  "slug": "006-prg"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-001",
+                  "name": "All_About_Timing",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/001-all-about-timing",
+                  "slug": "001-all-about-timing"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-002",
+                  "name": "Cashhat_The_Ripper",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/002-cashhat-the-ripper",
+                  "slug": "002-cashhat-the-ripper"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-003",
+                  "name": "Cats_At_The_Beach",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/003-cats-at-the-beach",
+                  "slug": "003-cats-at-the-beach"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-004",
+                  "name": "Grey_Divers",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/004-grey-divers",
+                  "slug": "004-grey-divers"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-005",
+                  "name": "No_More_Tones",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/005-no-more-tones",
+                  "slug": "005-no-more-tones"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-006",
+                  "name": "Out_In_Plain_Sight",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/006-out-in-plain-sight",
+                  "slug": "006-out-in-plain-sight"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-007",
+                  "name": "Tones",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/007-tones",
+                  "slug": "007-tones"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2024-qualification-misc-008",
+                  "name": "Verilog_Count",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/misc/008-verilog-count",
+                  "slug": "008-verilog-count"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2024-qualification-pwn-001",
+                  "name": "Baby_Fmtstr",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/pwn/001-baby-fmtstr",
+                  "slug": "001-baby-fmtstr"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2024-qualification-pwn-002",
+                  "name": "Baby_Goods",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/pwn/002-baby-goods",
+                  "slug": "002-baby-goods"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2024-qualification-pwn-003",
+                  "name": "Heap_Heap_Heap",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/pwn/003-heap-heap-heap",
+                  "slug": "003-heap-heap-heap"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2024-qualification-pwn-004",
+                  "name": "Slingring_Factory",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/pwn/004-slingring-factory",
+                  "slug": "004-slingring-factory"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2024-qualification-pwn-005",
+                  "name": "The_Motorala",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/pwn/005-the-motorala",
+                  "slug": "005-the-motorala"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2024-qualification-pwn-006",
+                  "name": "The_Motorala_2",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/pwn/006-the-motorala-2",
+                  "slug": "006-the-motorala-2"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2024-qualification-rev-001",
+                  "name": "Bees_Password",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/rev/001-bees-password",
+                  "slug": "001-bees-password"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2024-qualification-rev-002",
+                  "name": "Cooking_Mama",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/rev/002-cooking-mama",
+                  "slug": "002-cooking-mama"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2024-qualification-rev-003",
+                  "name": "Mazeware",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/rev/003-mazeware",
+                  "slug": "003-mazeware"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2024-qualification-rev-004",
+                  "name": "Pattern_Enigma_Matrix",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/rev/004-pattern-enigma-matrix",
+                  "slug": "004-pattern-enigma-matrix"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2024-qualification-rev-005",
+                  "name": "Phaser_JS",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/rev/005-phaser-js",
+                  "slug": "005-phaser-js"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2024-qualification-rev-006",
+                  "name": "serialcrypt",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/rev/006-serialcrypt",
+                  "slug": "006-serialcrypt"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2024-qualification-web-001",
+                  "name": "Baby_Web",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/web/001-baby-web",
+                  "slug": "001-baby-web"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2024-qualification-web-002",
+                  "name": "Fearless_Concurrency",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/web/002-fearless-concurrency",
+                  "slug": "002-fearless-concurrency"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2024-qualification-web-003",
+                  "name": "Greyctf_Survey",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/web/003-greyctf-survey",
+                  "slug": "003-greyctf-survey"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2024-qualification-web-004",
+                  "name": "Markdown_Parser",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/web/004-markdown-parser",
+                  "slug": "004-markdown-parser"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2024-qualification-web-005",
+                  "name": "No_Sql_Injection",
+                  "path": "competitions/grey-cat-the-flag/2024/rounds/qualification/web/005-no-sql-injection",
+                  "slug": "005-no-sql-injection"
+                }
+              ],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifiers",
+              "path": "competitions/grey-cat-the-flag/2024/rounds/qualification"
+            }
+          ],
           "year": 2024
         },
         {
           "divisions": [],
           "name": "Grey Cat The Flag 2025",
           "path": "competitions/grey-cat-the-flag/2025",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "blockchain",
+                  "id": "grey-cat-the-flag-2025-main-blockchain-001",
+                  "name": "Launchpad",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/blockchain/001-launchpad",
+                  "slug": "001-launchpad"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "grey-cat-the-flag-2025-main-blockchain-002",
+                  "name": "Rational",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/blockchain/002-rational",
+                  "slug": "002-rational"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2025-main-crypto-001",
+                  "name": "Idk",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/crypto/001-idk",
+                  "slug": "001-idk"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2025-main-crypto-002",
+                  "name": "Not_A_Permutation_Matrix",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/crypto/002-not-a-permutation-matrix",
+                  "slug": "002-not-a-permutation-matrix"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2025-main-crypto-003",
+                  "name": "Shaker",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/crypto/003-shaker",
+                  "slug": "003-shaker"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2025-main-crypto-004",
+                  "name": "Uwusignatures",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/crypto/004-uwusignatures",
+                  "slug": "004-uwusignatures"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2025-main-forensics-001",
+                  "name": "Connection_Issues",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/forensics/001-connection-issues",
+                  "slug": "001-connection-issues"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2025-main-forensics-002",
+                  "name": "Layer_Cake",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/forensics/002-layer-cake",
+                  "slug": "002-layer-cake"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2025-main-forensics-003",
+                  "name": "Notsus.Exe",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/forensics/003-notsus-exe",
+                  "slug": "003-notsus-exe"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-001",
+                  "name": "Baby_Bytes",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/001-baby-bytes",
+                  "slug": "001-baby-bytes"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-002",
+                  "name": "Countle_Training_Centre",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/002-countle-training-centre",
+                  "slug": "002-countle-training-centre"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-003",
+                  "name": "Elijahs_Sequential_Ctf",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/003-elijahs-sequential-ctf",
+                  "slug": "003-elijahs-sequential-ctf"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-004",
+                  "name": "Oops",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/004-oops",
+                  "slug": "004-oops"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-005",
+                  "name": "Reversing_101",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/005-reversing-101",
+                  "slug": "005-reversing-101"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-006",
+                  "name": "Secret_Development_Kit",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/006-secret-development-kit",
+                  "slug": "006-secret-development-kit"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-007",
+                  "name": "Subgb",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/007-subgb",
+                  "slug": "007-subgb"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2025-main-misc-008",
+                  "name": "Tung_Tung_Tung_Sahur",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/misc/008-tung-tung-tung-sahur",
+                  "slug": "008-tung-tung-tung-sahur"
+                },
+                {
+                  "category": "osint",
+                  "id": "grey-cat-the-flag-2025-main-osint-001",
+                  "name": "A_Walk_In_The_Park",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/osint/001-a-walk-in-the-park",
+                  "slug": "001-a-walk-in-the-park"
+                },
+                {
+                  "category": "osint",
+                  "id": "grey-cat-the-flag-2025-main-osint-002",
+                  "name": "By_The_Banana_Tree",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/osint/002-by-the-banana-tree",
+                  "slug": "002-by-the-banana-tree"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2025-main-pwn-001",
+                  "name": "Adversarial_Beaver",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/pwn/001-adversarial-beaver",
+                  "slug": "001-adversarial-beaver"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2025-main-pwn-002",
+                  "name": "Infinite_Connect_Four",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/pwn/002-infinite-connect-four",
+                  "slug": "002-infinite-connect-four"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2025-main-pwn-003",
+                  "name": "Vexed",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/pwn/003-vexed",
+                  "slug": "003-vexed"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2025-main-rev-001",
+                  "name": "Meowware",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/rev/001-meowware",
+                  "slug": "001-meowware"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2025-main-rev-002",
+                  "name": "Sksksk",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/rev/002-sksksk",
+                  "slug": "002-sksksk"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2025-main-rev-003",
+                  "name": "Thecatshop",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/rev/003-thecatshop",
+                  "slug": "003-thecatshop"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2025-main-rev-004",
+                  "name": "Whr_Cat",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/rev/004-whr-cat",
+                  "slug": "004-whr-cat"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2025-main-web-001",
+                  "name": "C2",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/web/001-c2",
+                  "slug": "001-c2"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2025-main-web-002",
+                  "name": "Hft",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/web/002-hft",
+                  "slug": "002-hft"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2025-main-web-003",
+                  "name": "Rainbow_Road",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/web/003-rainbow-road",
+                  "slug": "003-rainbow-road"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2025-main-web-004",
+                  "name": "Sgrpc",
+                  "path": "competitions/grey-cat-the-flag/2025/rounds/main/web/004-sgrpc",
+                  "slug": "004-sgrpc"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/grey-cat-the-flag/2025/rounds/main"
+            }
+          ],
           "year": 2025
         },
         {
@@ -112,6 +967,231 @@
               "id": "finals",
               "name": "Finals",
               "path": "competitions/grey-cat-the-flag/2026/rounds/finals"
+            },
+            {
+              "challenges": [
+                {
+                  "category": "ai",
+                  "id": "grey-cat-the-flag-2026-qualification-ai-001",
+                  "name": "Duality_in_All_Things",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/ai/001-duality-in-all-things",
+                  "slug": "001-duality-in-all-things"
+                },
+                {
+                  "category": "ai",
+                  "id": "grey-cat-the-flag-2026-qualification-ai-002",
+                  "name": "If_Models_Could_Dream",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/ai/002-if-models-could-dream",
+                  "slug": "002-if-models-could-dream"
+                },
+                {
+                  "category": "ai",
+                  "id": "grey-cat-the-flag-2026-qualification-ai-003",
+                  "name": "Jurgens_Revenge",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/ai/003-jurgens-revenge",
+                  "slug": "003-jurgens-revenge"
+                },
+                {
+                  "category": "ai",
+                  "id": "grey-cat-the-flag-2026-qualification-ai-004",
+                  "name": "SABLE",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/ai/004-sable",
+                  "slug": "004-sable"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2026-qualification-crypto-001",
+                  "name": "AE_no_S",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/crypto/001-ae-no-s",
+                  "slug": "001-ae-no-s"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2026-qualification-crypto-002",
+                  "name": "babyRSA",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/crypto/002-babyrsa",
+                  "slug": "002-babyrsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2026-qualification-crypto-003",
+                  "name": "caexor",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/crypto/003-caexor",
+                  "slug": "003-caexor"
+                },
+                {
+                  "category": "crypto",
+                  "id": "grey-cat-the-flag-2026-qualification-crypto-004",
+                  "name": "filter_flag",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/crypto/004-filter-flag",
+                  "slug": "004-filter-flag"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2026-qualification-forensics-001",
+                  "name": "APTV3R4_STRIKES_AGAIN",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/forensics/001-aptv3r4-strikes-again",
+                  "slug": "001-aptv3r4-strikes-again"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2026-qualification-forensics-002",
+                  "name": "Chiaroscuro",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/forensics/002-chiaroscuro",
+                  "slug": "002-chiaroscuro"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2026-qualification-forensics-003",
+                  "name": "Crimewatch",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/forensics/003-crimewatch",
+                  "slug": "003-crimewatch"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2026-qualification-forensics-004",
+                  "name": "Fort_Knockies",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/forensics/004-fort-knockies",
+                  "slug": "004-fort-knockies"
+                },
+                {
+                  "category": "forensics",
+                  "id": "grey-cat-the-flag-2026-qualification-forensics-005",
+                  "name": "Grey_Yuumi",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/forensics/005-grey-yuumi",
+                  "slug": "005-grey-yuumi"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2026-qualification-misc-001",
+                  "name": "An_old_soviet_terminal",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/misc/001-an-old-soviet-terminal",
+                  "slug": "001-an-old-soviet-terminal"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2026-qualification-misc-002",
+                  "name": "Codex_Computer_Use",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/misc/002-codex-computer-use",
+                  "slug": "002-codex-computer-use"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2026-qualification-misc-003",
+                  "name": "Say_My_Name",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/misc/003-say-my-name",
+                  "slug": "003-say-my-name"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2026-qualification-misc-004",
+                  "name": "Training_Shooting_Flags",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/misc/004-training-shooting-flags",
+                  "slug": "004-training-shooting-flags"
+                },
+                {
+                  "category": "misc",
+                  "id": "grey-cat-the-flag-2026-qualification-misc-005",
+                  "name": "Wait_a_minute",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/misc/005-wait-a-minute",
+                  "slug": "005-wait-a-minute"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2026-qualification-pwn-001",
+                  "name": "baby_bof",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/pwn/001-baby-bof",
+                  "slug": "001-baby-bof"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2026-qualification-pwn-002",
+                  "name": "babyheap",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/pwn/002-babyheap",
+                  "slug": "002-babyheap"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2026-qualification-pwn-003",
+                  "name": "dbench_jumbf",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/pwn/003-dbench-jumbf",
+                  "slug": "003-dbench-jumbf"
+                },
+                {
+                  "category": "pwn",
+                  "id": "grey-cat-the-flag-2026-qualification-pwn-004",
+                  "name": "elite_ball_knowledge",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/pwn/004-elite-ball-knowledge",
+                  "slug": "004-elite-ball-knowledge"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2026-qualification-rev-001",
+                  "name": "3d_maze",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/rev/001-3d-maze",
+                  "slug": "001-3d-maze"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2026-qualification-rev-002",
+                  "name": "ghidra_gangster_edition",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/rev/002-ghidra-gangster-edition",
+                  "slug": "002-ghidra-gangster-edition"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2026-qualification-rev-003",
+                  "name": "lights_out",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/rev/003-lights-out",
+                  "slug": "003-lights-out"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2026-qualification-rev-004",
+                  "name": "my_greycat",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/rev/004-my-greycat",
+                  "slug": "004-my-greycat"
+                },
+                {
+                  "category": "rev",
+                  "id": "grey-cat-the-flag-2026-qualification-rev-005",
+                  "name": "spidr",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/rev/005-spidr",
+                  "slug": "005-spidr"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2026-qualification-web-001",
+                  "name": "Greyhats_Gallery",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/web/001-greyhats-gallery",
+                  "slug": "001-greyhats-gallery"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2026-qualification-web-002",
+                  "name": "Pollution",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/web/002-pollution",
+                  "slug": "002-pollution"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2026-qualification-web-003",
+                  "name": "Red_Flag",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/web/003-red-flag",
+                  "slug": "003-red-flag"
+                },
+                {
+                  "category": "web",
+                  "id": "grey-cat-the-flag-2026-qualification-web-004",
+                  "name": "SeeTeeEffedIn",
+                  "path": "competitions/grey-cat-the-flag/2026/rounds/qualification/web/004-seeteeeffedin",
+                  "slug": "004-seeteeeffedin"
+                }
+              ],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifiers",
+              "path": "competitions/grey-cat-the-flag/2026/rounds/qualification"
             },
             {
               "challenges": [],
@@ -129,7 +1209,276 @@
       "path": "competitions/grey-cat-the-flag"
     },
     {
-      "editions": [],
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Lag and Crash 2026",
+          "path": "competitions/lag-and-crash/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2026-main-crypto-001",
+                  "name": "PRNGbreakthrough",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/crypto/001-prngbreakthrough",
+                  "slug": "001-prngbreakthrough"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2026-main-crypto-002",
+                  "name": "ProtoCipher67",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/crypto/002-protocipher67",
+                  "slug": "002-protocipher67"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2026-main-crypto-003",
+                  "name": "Round_and_Round",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/crypto/003-round-and-round",
+                  "slug": "003-round-and-round"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2026-main-crypto-004",
+                  "name": "infinite_bit_security",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/crypto/004-infinite-bit-security",
+                  "slug": "004-infinite-bit-security"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2026-main-crypto-005",
+                  "name": "lf_lf_lfsr_sr_sr",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/crypto/005-lf-lf-lfsr-sr-sr",
+                  "slug": "005-lf-lf-lfsr-sr-sr"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2026-main-crypto-006",
+                  "name": "wrenchesbank",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/crypto/006-wrenchesbank",
+                  "slug": "006-wrenchesbank"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2026-main-forensics-001",
+                  "name": "Heartbleed",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/forensics/001-heartbleed",
+                  "slug": "001-heartbleed"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2026-main-forensics-002",
+                  "name": "Keeper",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/forensics/002-keeper",
+                  "slug": "002-keeper"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2026-main-forensics-003",
+                  "name": "Lorem_ipsum",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/forensics/003-lorem-ipsum",
+                  "slug": "003-lorem-ipsum"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2026-main-forensics-004",
+                  "name": "Operation_Conductor_Part_1",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/forensics/004-operation-conductor-part-1",
+                  "slug": "004-operation-conductor-part-1"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2026-main-forensics-005",
+                  "name": "Ping2Win",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/forensics/005-ping2win",
+                  "slug": "005-ping2win"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2026-main-forensics-006",
+                  "name": "PowerSploit",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/forensics/006-powersploit",
+                  "slug": "006-powersploit"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2026-main-misc-001",
+                  "name": "E_Files",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/misc/001-e-files",
+                  "slug": "001-e-files"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2026-main-misc-002",
+                  "name": "Rubics_Cube",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/misc/002-rubics-cube",
+                  "slug": "002-rubics-cube"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2026-main-misc-003",
+                  "name": "hyperboros",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/misc/003-hyperboros",
+                  "slug": "003-hyperboros"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2026-main-misc-004",
+                  "name": "pyj_pyjail_ail",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/misc/004-pyj-pyjail-ail",
+                  "slug": "004-pyj-pyjail-ail"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2026-main-osint-001",
+                  "name": "Operation_Conductor_Part_2",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/osint/001-operation-conductor-part-2",
+                  "slug": "001-operation-conductor-part-2"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2026-main-osint-002",
+                  "name": "Quarrying_Around",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/osint/002-quarrying-around",
+                  "slug": "002-quarrying-around"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2026-main-osint-003",
+                  "name": "Spring_will_be_here_soon...",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/osint/003-spring-will-be-here-soon",
+                  "slug": "003-spring-will-be-here-soon"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2026-main-osint-004",
+                  "name": "The_Oregon_Trail",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/osint/004-the-oregon-trail",
+                  "slug": "004-the-oregon-trail"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2026-main-osint-005",
+                  "name": "hypebeast",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/osint/005-hypebeast",
+                  "slug": "005-hypebeast"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2026-main-osint-006",
+                  "name": "john",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/osint/006-john",
+                  "slug": "006-john"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2026-main-osint-007",
+                  "name": "just_a_osint_challenge",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/osint/007-just-a-osint-challenge",
+                  "slug": "007-just-a-osint-challenge"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2026-main-pwn-001",
+                  "name": "Puppy_Petsmart",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/pwn/001-puppy-petsmart",
+                  "slug": "001-puppy-petsmart"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2026-main-pwn-002",
+                  "name": "baby_heap",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/pwn/002-baby-heap",
+                  "slug": "002-baby-heap"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2026-main-pwn-003",
+                  "name": "do_it",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/pwn/003-do-it",
+                  "slug": "003-do-it"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2026-main-pwn-004",
+                  "name": "intro_to_malloc",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/pwn/004-intro-to-malloc",
+                  "slug": "004-intro-to-malloc"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2026-main-pwn-005",
+                  "name": "looping_the_frames",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/pwn/005-looping-the-frames",
+                  "slug": "005-looping-the-frames"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2026-main-pwn-006",
+                  "name": "mixed_signals",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/pwn/006-mixed-signals",
+                  "slug": "006-mixed-signals"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2026-main-pwn-007",
+                  "name": "overly_simplified_pwn_challenge_v2",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/pwn/007-overly-simplified-pwn-challenge-v2",
+                  "slug": "007-overly-simplified-pwn-challenge-v2"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2026-main-rev-001",
+                  "name": "Flag_Transfer_Protocol",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/rev/001-flag-transfer-protocol",
+                  "slug": "001-flag-transfer-protocol"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2026-main-rev-002",
+                  "name": "effc",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/rev/002-effc",
+                  "slug": "002-effc"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2026-main-rev-003",
+                  "name": "got_or_not",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/rev/003-got-or-not",
+                  "slug": "003-got-or-not"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2026-main-rev-004",
+                  "name": "infohazard",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/rev/004-infohazard",
+                  "slug": "004-infohazard"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2026-main-rev-005",
+                  "name": "lets_go",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/rev/005-lets-go",
+                  "slug": "005-lets-go"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2026-main-web-001",
+                  "name": "smuggler",
+                  "path": "competitions/lag-and-crash/2026/rounds/main/web/001-smuggler",
+                  "slug": "001-smuggler"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/lag-and-crash/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
       "id": "lag-and-crash",
       "name": "Lag and Crash",
       "path": "competitions/lag-and-crash"
@@ -142,7 +1491,232 @@
           "path": "competitions/seetf/2022",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-001",
+                  "name": "close_enough",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/001-close-enough",
+                  "slug": "001-close-enough"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-002",
+                  "name": "dlp",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/002-dlp",
+                  "slug": "002-dlp"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-003",
+                  "name": "lost_modulus",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/003-lost-modulus",
+                  "slug": "003-lost-modulus"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-004",
+                  "name": "modifiability",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/004-modifiability",
+                  "slug": "004-modifiability"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-005",
+                  "name": "neutrality",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/005-neutrality",
+                  "slug": "005-neutrality"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-006",
+                  "name": "probability",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/006-probability",
+                  "slug": "006-probability"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-007",
+                  "name": "rc4",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/007-rc4",
+                  "slug": "007-rc4"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-008",
+                  "name": "the_true_ecc",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/008-the-true-ecc",
+                  "slug": "008-the-true-ecc"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2022-main-crypto-009",
+                  "name": "universality",
+                  "path": "competitions/seetf/2022/rounds/main/crypto/009-universality",
+                  "slug": "009-universality"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2022-main-pwn-001",
+                  "name": "4mats",
+                  "path": "competitions/seetf/2022/rounds/main/pwn/001-4mats",
+                  "slug": "001-4mats"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2022-main-pwn-002",
+                  "name": "easy_overflow",
+                  "path": "competitions/seetf/2022/rounds/main/pwn/002-easy-overflow",
+                  "slug": "002-easy-overflow"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2022-main-pwn-003",
+                  "name": "hall_of_fame",
+                  "path": "competitions/seetf/2022/rounds/main/pwn/003-hall-of-fame",
+                  "slug": "003-hall-of-fame"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2022-main-pwn-004",
+                  "name": "huffbleed",
+                  "path": "competitions/seetf/2022/rounds/main/pwn/004-huffbleed",
+                  "slug": "004-huffbleed"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2022-main-pwn-005",
+                  "name": "pointytail",
+                  "path": "competitions/seetf/2022/rounds/main/pwn/005-pointytail",
+                  "slug": "005-pointytail"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2022-main-pwn-006",
+                  "name": "pokemonbattle",
+                  "path": "competitions/seetf/2022/rounds/main/pwn/006-pokemonbattle",
+                  "slug": "006-pokemonbattle"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2022-main-pwn-007",
+                  "name": "wayyang",
+                  "path": "competitions/seetf/2022/rounds/main/pwn/007-wayyang",
+                  "slug": "007-wayyang"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-001",
+                  "name": "babyreeee",
+                  "path": "competitions/seetf/2022/rounds/main/rev/001-babyreeee",
+                  "slug": "001-babyreeee"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-002",
+                  "name": "bestsoftware",
+                  "path": "competitions/seetf/2022/rounds/main/rev/002-bestsoftware",
+                  "slug": "002-bestsoftware"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-003",
+                  "name": "intro_to_programming",
+                  "path": "competitions/seetf/2022/rounds/main/rev/003-intro-to-programming",
+                  "slug": "003-intro-to-programming"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-004",
+                  "name": "its_right_there",
+                  "path": "competitions/seetf/2022/rounds/main/rev/004-its-right-there",
+                  "slug": "004-its-right-there"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-005",
+                  "name": "magic",
+                  "path": "competitions/seetf/2022/rounds/main/rev/005-magic",
+                  "slug": "005-magic"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-006",
+                  "name": "stomped",
+                  "path": "competitions/seetf/2022/rounds/main/rev/006-stomped",
+                  "slug": "006-stomped"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-007",
+                  "name": "sudocv",
+                  "path": "competitions/seetf/2022/rounds/main/rev/007-sudocv",
+                  "slug": "007-sudocv"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2022-main-rev-008",
+                  "name": "susware",
+                  "path": "competitions/seetf/2022/rounds/main/rev/008-susware",
+                  "slug": "008-susware"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-001",
+                  "name": "charlottes_web",
+                  "path": "competitions/seetf/2022/rounds/main/web/001-charlottes-web",
+                  "slug": "001-charlottes-web"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-002",
+                  "name": "flagportal",
+                  "path": "competitions/seetf/2022/rounds/main/web/002-flagportal",
+                  "slug": "002-flagportal"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-003",
+                  "name": "log4security",
+                  "path": "competitions/seetf/2022/rounds/main/web/003-log4security",
+                  "slug": "003-log4security"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-004",
+                  "name": "ssrf",
+                  "path": "competitions/seetf/2022/rounds/main/web/004-ssrf",
+                  "slug": "004-ssrf"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-005",
+                  "name": "star_cereal",
+                  "path": "competitions/seetf/2022/rounds/main/web/005-star-cereal",
+                  "slug": "005-star-cereal"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-006",
+                  "name": "the_pigeon_files",
+                  "path": "competitions/seetf/2022/rounds/main/web/006-the-pigeon-files",
+                  "slug": "006-the-pigeon-files"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-007",
+                  "name": "username_generator",
+                  "path": "competitions/seetf/2022/rounds/main/web/007-username-generator",
+                  "slug": "007-username-generator"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2022-main-web-008",
+                  "name": "xspwn",
+                  "path": "competitions/seetf/2022/rounds/main/web/008-xspwn",
+                  "slug": "008-xspwn"
+                }
+              ],
               "division_id": null,
               "id": "main",
               "name": "Main",
@@ -157,7 +1731,295 @@
           "path": "competitions/seetf/2023",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "blockchain",
+                  "id": "seetf-2023-main-blockchain-001",
+                  "name": "Murky_SEEPass",
+                  "path": "competitions/seetf/2023/rounds/main/blockchain/001-murky-seepass",
+                  "slug": "001-murky-seepass"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "seetf-2023-main-blockchain-002",
+                  "name": "Operation_Feathered_Fortune_Fiasco",
+                  "path": "competitions/seetf/2023/rounds/main/blockchain/002-operation-feathered-fortune-fiasco",
+                  "slug": "002-operation-feathered-fortune-fiasco"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "seetf-2023-main-blockchain-003",
+                  "name": "Pigeon_Bank",
+                  "path": "competitions/seetf/2023/rounds/main/blockchain/003-pigeon-bank",
+                  "slug": "003-pigeon-bank"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "seetf-2023-main-blockchain-004",
+                  "name": "Pigeon_Vault",
+                  "path": "competitions/seetf/2023/rounds/main/blockchain/004-pigeon-vault",
+                  "slug": "004-pigeon-vault"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-001",
+                  "name": "BabyRC4",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/001-babyrc4",
+                  "slug": "001-babyrc4"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-002",
+                  "name": "Dumb_Chall",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/002-dumb-chall",
+                  "slug": "002-dumb-chall"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-003",
+                  "name": "Hard_To_Write",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/003-hard-to-write",
+                  "slug": "003-hard-to-write"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-004",
+                  "name": "Isogeny_Maze",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/004-isogeny-maze",
+                  "slug": "004-isogeny-maze"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-005",
+                  "name": "No_Subbox",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/005-no-subbox",
+                  "slug": "005-no-subbox"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-006",
+                  "name": "Non-neutrality",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/006-non-neutrality",
+                  "slug": "006-non-neutrality"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-007",
+                  "name": "OpenEndedRSA",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/007-openendedrsa",
+                  "slug": "007-openendedrsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-008",
+                  "name": "Qskates",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/008-qskates",
+                  "slug": "008-qskates"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-009",
+                  "name": "Romeo_and_Juliet",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/009-romeo-and-juliet",
+                  "slug": "009-romeo-and-juliet"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-010",
+                  "name": "Semaphore",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/010-semaphore",
+                  "slug": "010-semaphore"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-011",
+                  "name": "Shard",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/011-shard",
+                  "slug": "011-shard"
+                },
+                {
+                  "category": "crypto",
+                  "id": "seetf-2023-main-crypto-012",
+                  "name": "onelinecrypto",
+                  "path": "competitions/seetf/2023/rounds/main/crypto/012-onelinecrypto",
+                  "slug": "012-onelinecrypto"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2023-main-pwn-001",
+                  "name": "CSTutorial",
+                  "path": "competitions/seetf/2023/rounds/main/pwn/001-cstutorial",
+                  "slug": "001-cstutorial"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2023-main-pwn-002",
+                  "name": "Great_Expectations",
+                  "path": "competitions/seetf/2023/rounds/main/pwn/002-great-expectations",
+                  "slug": "002-great-expectations"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2023-main-pwn-003",
+                  "name": "Mmap_note",
+                  "path": "competitions/seetf/2023/rounds/main/pwn/003-mmap-note",
+                  "slug": "003-mmap-note"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2023-main-pwn-004",
+                  "name": "Shellcode_As_A_Service",
+                  "path": "competitions/seetf/2023/rounds/main/pwn/004-shellcode-as-a-service",
+                  "slug": "004-shellcode-as-a-service"
+                },
+                {
+                  "category": "pwn",
+                  "id": "seetf-2023-main-pwn-005",
+                  "name": "babySheep",
+                  "path": "competitions/seetf/2023/rounds/main/pwn/005-babysheep",
+                  "slug": "005-babysheep"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-001",
+                  "name": "CompileMe",
+                  "path": "competitions/seetf/2023/rounds/main/rev/001-compileme",
+                  "slug": "001-compileme"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-002",
+                  "name": "Cubeland",
+                  "path": "competitions/seetf/2023/rounds/main/rev/002-cubeland",
+                  "slug": "002-cubeland"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-003",
+                  "name": "Data_Structures_and_Algorithms",
+                  "path": "competitions/seetf/2023/rounds/main/rev/003-data-structures-and-algorithms",
+                  "slug": "003-data-structures-and-algorithms"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-004",
+                  "name": "Linear_Programming",
+                  "path": "competitions/seetf/2023/rounds/main/rev/004-linear-programming",
+                  "slug": "004-linear-programming"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-005",
+                  "name": "NOW",
+                  "path": "competitions/seetf/2023/rounds/main/rev/005-now",
+                  "slug": "005-now"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-006",
+                  "name": "Sleight_of_Hand",
+                  "path": "competitions/seetf/2023/rounds/main/rev/006-sleight-of-hand",
+                  "slug": "006-sleight-of-hand"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-007",
+                  "name": "Woodchecker",
+                  "path": "competitions/seetf/2023/rounds/main/rev/007-woodchecker",
+                  "slug": "007-woodchecker"
+                },
+                {
+                  "category": "rev",
+                  "id": "seetf-2023-main-rev-008",
+                  "name": "decompile-me",
+                  "path": "competitions/seetf/2023/rounds/main/rev/008-decompile-me",
+                  "slug": "008-decompile-me"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-001",
+                  "name": "Express_JavaScript_Security",
+                  "path": "competitions/seetf/2023/rounds/main/web/001-express-javascript-security",
+                  "slug": "001-express-javascript-security"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-002",
+                  "name": "Mandatory_Notes_Challenge",
+                  "path": "competitions/seetf/2023/rounds/main/web/002-mandatory-notes-challenge",
+                  "slug": "002-mandatory-notes-challenge"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-003",
+                  "name": "Now_You_C_Me",
+                  "path": "competitions/seetf/2023/rounds/main/web/003-now-you-c-me",
+                  "slug": "003-now-you-c-me"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-004",
+                  "name": "PlantUML",
+                  "path": "competitions/seetf/2023/rounds/main/web/004-plantuml",
+                  "slug": "004-plantuml"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-005",
+                  "name": "Sourceful_Guessless_Web",
+                  "path": "competitions/seetf/2023/rounds/main/web/005-sourceful-guessless-web",
+                  "slug": "005-sourceful-guessless-web"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-006",
+                  "name": "Star_Cereal_Episode_4_The_Revenge_of_the_Breakfast",
+                  "path": "competitions/seetf/2023/rounds/main/web/006-star-cereal-episode-4-the-revenge-of-the-breakfast",
+                  "slug": "006-star-cereal-episode-4-the-revenge-of-the-breakfast"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-007",
+                  "name": "Throw_your_malware_here",
+                  "path": "competitions/seetf/2023/rounds/main/web/007-throw-your-malware-here",
+                  "slug": "007-throw-your-malware-here"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-008",
+                  "name": "Wasmabism",
+                  "path": "competitions/seetf/2023/rounds/main/web/008-wasmabism",
+                  "slug": "008-wasmabism"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-009",
+                  "name": "ezXXE",
+                  "path": "competitions/seetf/2023/rounds/main/web/009-ezxxe",
+                  "slug": "009-ezxxe"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-010",
+                  "name": "file_uploader_1",
+                  "path": "competitions/seetf/2023/rounds/main/web/010-file-uploader-1",
+                  "slug": "010-file-uploader-1"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-011",
+                  "name": "file_uploader_2",
+                  "path": "competitions/seetf/2023/rounds/main/web/011-file-uploader-2",
+                  "slug": "011-file-uploader-2"
+                },
+                {
+                  "category": "web",
+                  "id": "seetf-2023-main-web-012",
+                  "name": "readonly",
+                  "path": "competitions/seetf/2023/rounds/main/web/012-readonly",
+                  "slug": "012-readonly"
+                }
+              ],
               "division_id": null,
               "id": "main",
               "name": "Main",

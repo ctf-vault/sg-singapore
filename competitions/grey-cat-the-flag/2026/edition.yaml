@@ -1,23 +1,28 @@
-schema_version: "1.0"
+schema_version: '1.0'
 id: grey-cat-the-flag-2026
 competition_id: grey-cat-the-flag
 year: 2026
 name: Grey Cat The Flag 2026
-status: planned
+status: completed
 verification: verified
 dates:
-  start: "2026-05-30"
-  end: "2026-06-28"
+  start: '2026-05-30'
+  end: '2026-06-28'
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 31
 references:
-  - title: Grey Cat The Flag
-    url: https://ctf.nusgreyhats.org/
-    type: official_website
-    accessed: "2026-12-12"
-challenge_materials_imported: false
-notes: >-
-  Dates cover the official qualifier and finals windows published on the 2026
-  site (GMT+8). The site also lists a GCTF Summit on 2026-07-04, which is a
-  separate event and not recorded as a CTF round.
+- title: Grey Cat The Flag
+  url: https://ctf.nusgreyhats.org/
+  type: official_website
+  accessed: '2026-12-12'
+- title: CTFtime event 3178
+  url: https://ctftime.org/event/3178/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GreyCatTheFlag/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: Dates cover the official qualifier and finals windows published on the 2026 site (GMT+8). The site also lists a GCTF Summit on 2026-07-04, which is a separate event and not recorded as a CTF round.

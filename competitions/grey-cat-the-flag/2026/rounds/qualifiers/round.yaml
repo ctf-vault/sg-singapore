@@ -1,4 +1,4 @@
-schema_version: "1.0"
+schema_version: '1.0'
 id: qualifiers
 competition_id: grey-cat-the-flag
 edition_year: 2026
@@ -10,17 +10,15 @@ type: qualification
 delivery: online
 description: Online qualification round for Grey Cat The Flag 2026.
 dates:
-  start: "2026-05-30"
-  end: "2026-05-31"
+  start: '2026-05-30'
+  end: '2026-05-31'
 statistics:
   challenge_count: null
   participant_count: null
 references:
-  - title: Grey Cat The Flag
-    url: https://ctf.nusgreyhats.org/
-    type: official_website
-    accessed: "2026-12-12"
+- title: Grey Cat The Flag
+  url: https://ctf.nusgreyhats.org/
+  type: official_website
+  accessed: '2026-12-12'
 verification: verified
-notes: >-
-  Official site states qualifiers are online, 30th May 10am to 31st May 10am
-  (GMT+8).
+notes: Official site states qualifiers are online, 30th May 10am to 31st May 10am (GMT+8).

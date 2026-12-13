@@ -1,4 +1,4 @@
-schema_version: "1.0"
+schema_version: '1.0'
 id: grey-cat-the-flag-2024
 competition_id: grey-cat-the-flag
 year: 2024
@@ -10,14 +10,19 @@ dates:
   end: null
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 40
 references:
-  - title: Grey Cat The Flag (past winners list includes 2024)
-    url: https://ctf.nusgreyhats.org/
-    type: official_website
-    accessed: "2026-12-12"
-challenge_materials_imported: false
-notes: >-
-  Edition existence is evidenced by the official Grey Cat The Flag past winners
-  list. Exact dates and round structure were not confirmed from official sources
-  during this review.
+- title: Grey Cat The Flag (past winners list includes 2024)
+  url: https://ctf.nusgreyhats.org/
+  type: official_website
+  accessed: '2026-12-12'
+- title: CTFtime event 2242
+  url: https://ctftime.org/event/2242/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GreyCatTheFlag/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: Edition existence is evidenced by the official Grey Cat The Flag past winners list. Exact dates and round structure were not confirmed from official sources during this review.
