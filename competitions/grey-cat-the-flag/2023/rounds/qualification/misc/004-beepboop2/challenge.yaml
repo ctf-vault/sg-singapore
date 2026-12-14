@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2023-qualification-misc-004
+name: beepboop2
+slug: 004-beepboop2
+original_name: beepboop2
+competition_id: grey-cat-the-flag
+edition_year: 2023
+division_id: null
+round_id: qualification
+category: misc
+original_category: misc
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: NUSGreyhats/greyctf23-challs-public
+  commit: 01feeab26514906d900c2fe4f96940899b5e922c
+  original_path: quals/misc/beepboop2
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf23-challs-public/tree/01feeab26514906d900c2fe4f96940899b5e922c/quals/misc/beepboop2
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

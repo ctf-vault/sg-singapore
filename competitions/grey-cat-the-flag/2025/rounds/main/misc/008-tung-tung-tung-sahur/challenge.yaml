@@ -24,10 +24,11 @@ provenance:
   original_path: ctfs/GreyCatTheFlag/2025/misc/Tung_Tung_Tung_Sahur
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
   modifications: []
-  omissions: []
+  omissions:
+  - 3 local file(s) are not the organiser repository's bytes at this path (README.md, dist-tung_tung_tung_sahur.zip:dist-tung_tung_tung_sahur/output.txt, dist-tung_tung_tung_sahur.zip:dist-tung_tung_tung_sahur/tung_tung_tung_sahur.py); content came from the earlier sajjadium archive import.
   checksum_verified: false
   checksums: []
 licensing:
@@ -41,6 +42,10 @@ environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf25-challs-public/tree/8d20a523175ca7f553398f83ae2ad4d47fdae6c7/qualifiers/ezpz/tung_tung_tung_sahur
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
 notes: null

@@ -24,23 +24,28 @@ provenance:
   original_path: ctfs/SEETF/2023/web/Wasmabism
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
   modifications: []
-  omissions: []
+  omissions:
+  - 16 local file(s) are not the organiser repository's bytes at this path (README.md, docker-compose.yml, admin/package.json); content came from the earlier sajjadium archive import.
   checksum_verified: false
   checksums: []
 licensing:
-  declared_license: null
+  declared_license: GPL-3.0
   copyright_holder: null
-  redistribution: unknown
-  attribution_required: null
-  attribution: null
-  permission_reference: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Social Engineering Experts (https://github.com/Social-Engineering-Experts/SEETF-2023-Public)
+  permission_reference: https://github.com/Social-Engineering-Experts/SEETF-2023-Public/blob/2588dd0358cb83c8e7c6eb63743c2fe90e35a5b1/LICENSE
 environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2023-Public/tree/2588dd0358cb83c8e7c6eb63743c2fe90e35a5b1/challs/web/wasmabism
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
 notes: null

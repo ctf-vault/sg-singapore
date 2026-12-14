@@ -24,10 +24,12 @@ provenance:
   original_path: ctfs/GreyCatTheFlag/2022/rev/AngryRobot
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
-  modifications: []
-  omissions: []
+  modifications:
+  - The upstream challenge folder was not mirrored. The eight challenge archives are stored flat as 80 hex-named objects inside original/, of which 100 sha256-named files remain after earlier deduplication; the folder is therefore not a 1:1 copy of ctfs/GreyCatTheFlag/2022/rev/AngryRobot.
+  omissions:
+  - The upstream challenge folder was not mirrored. The eight challenge archives are stored flat as 80 hex-named objects inside original/, of which 100 sha256-named files remain after earlier deduplication; the folder is therefore not a 1:1 copy of ctfs/GreyCatTheFlag/2022/rev/AngryRobot.
   checksum_verified: false
   checksums: []
 licensing:
@@ -41,6 +43,10 @@ environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf-2022-public/tree/c8d74ef2c425bfc28e8a78d72cc525d9d1a16d5a/challenges/re/angry-robot
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
-notes: null
+notes: 'Flattened import: original/ holds hex/sha256-named files rather than the upstream directory layout, so individual files cannot be attributed to the upstream tree. Checksum verification against the organiser repository was not performed.'

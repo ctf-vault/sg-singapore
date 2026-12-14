@@ -157,3 +157,347 @@ repositories:
     notes: >-
       Domain was not resolvable during this review; kept as a known official
       reference from GovTech/CTFtime sources.
+
+  - schema_version: "1.0"
+    id: greyctf-2022-public
+    name: GreyCTF 2022 public challenge repository
+    source:
+      type: git
+      url: https://github.com/NUSGreyhats/greyctf-2022-public
+      owner: NUSGreyhats
+      repository: greyctf-2022-public
+      branch: main
+      commit: c8d74ef2c425bfc28e8a78d72cc525d9d1a16d5a
+      path: challenges
+    maintainer:
+      type: organization
+      name: NUS Greyhats
+      url: https://github.com/NUSGreyhats
+    competition_id: grey-cat-the-flag
+    edition_year: 2022
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-13"
+    content_types:
+      - challenge_materials
+      - solutions
+    challenge_count: 52
+    categories:
+      - crypto
+      - ezpz
+      - misc
+      - pwn
+      - re
+      - web
+    verification:
+      status: verified
+      last_checked: "2026-12-13"
+    licensing:
+      declared_license: null
+      redistribution: "unknown"
+    references:
+      - title: GreyCTF 2022 public challenge repository
+        url: https://github.com/NUSGreyhats/greyctf-2022-public
+        type: official_repository
+        accessed: "2026-12-13"
+    notes: >-
+      Organiser-published challenge sources and solutions. Every challenge in this
+      edition of the archive was located against this repository; copied files that
+      match it byte-for-byte are marked checksum_verified in challenge.yaml.
+
+  - schema_version: "1.0"
+    id: greyctf-2023-public
+    name: GreyCTF 2023 public challenge repository
+    source:
+      type: git
+      url: https://github.com/NUSGreyhats/greyctf23-challs-public
+      owner: NUSGreyhats
+      repository: greyctf23-challs-public
+      branch: main
+      commit: 01feeab26514906d900c2fe4f96940899b5e922c
+      path: quals
+    maintainer:
+      type: organization
+      name: NUS Greyhats
+      url: https://github.com/NUSGreyhats
+    competition_id: grey-cat-the-flag
+    edition_year: 2023
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-13"
+    content_types:
+      - challenge_materials
+      - solutions
+    challenge_count: 31
+    categories:
+      - crypto
+      - misc
+      - pwn
+      - rev
+      - web
+    verification:
+      status: verified
+      last_checked: "2026-12-13"
+    licensing:
+      declared_license: null
+      redistribution: "unknown"
+    references:
+      - title: GreyCTF 2023 public challenge repository
+        url: https://github.com/NUSGreyhats/greyctf23-challs-public
+        type: official_repository
+        accessed: "2026-12-13"
+    notes: >-
+      Organiser-published challenge sources and solutions. Every challenge in this
+      edition of the archive was located against this repository; copied files that
+      match it byte-for-byte are marked checksum_verified in challenge.yaml.
+
+  - schema_version: "1.0"
+    id: greyctf-2024-public
+    name: GreyCTF 2024 public challenge repository
+    source:
+      type: git
+      url: https://github.com/NUSGreyhats/greyctf24-challs-public
+      owner: NUSGreyhats
+      repository: greyctf24-challs-public
+      branch: main
+      commit: d94d6db2149184fbfafd75cb9f0a96d1dd2b88d8
+      path: quals
+    maintainer:
+      type: organization
+      name: NUS Greyhats
+      url: https://github.com/NUSGreyhats
+    competition_id: grey-cat-the-flag
+    edition_year: 2024
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-13"
+    content_types:
+      - challenge_materials
+      - solutions
+    challenge_count: 40
+    categories:
+      - blockchain
+      - crypto
+      - greycat_adventure
+      - misc
+      - pwn
+      - rev
+      - web
+    verification:
+      status: verified
+      last_checked: "2026-12-13"
+    licensing:
+      declared_license: null
+      redistribution: "unknown"
+    references:
+      - title: GreyCTF 2024 public challenge repository
+        url: https://github.com/NUSGreyhats/greyctf24-challs-public
+        type: official_repository
+        accessed: "2026-12-13"
+    notes: >-
+      Organiser-published challenge sources and solutions. Every challenge in this
+      edition of the archive was located against this repository; copied files that
+      match it byte-for-byte are marked checksum_verified in challenge.yaml.
+
+  - schema_version: "1.0"
+    id: greyctf-2025-public
+    name: GreyCTF 2025 public challenge repository
+    source:
+      type: git
+      url: https://github.com/NUSGreyhats/greyctf25-challs-public
+      owner: NUSGreyhats
+      repository: greyctf25-challs-public
+      branch: main
+      commit: 8d20a523175ca7f553398f83ae2ad4d47fdae6c7
+      path: qualifiers
+    maintainer:
+      type: organization
+      name: NUS Greyhats
+      url: https://github.com/NUSGreyhats
+    competition_id: grey-cat-the-flag
+    edition_year: 2025
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-13"
+    content_types:
+      - challenge_materials
+      - solutions
+    challenge_count: 33
+    categories:
+      - blockchain
+      - crypto
+      - ezpz
+      - forensics
+      - misc
+      - osint
+      - pwn
+      - rev
+      - web
+      - welcome
+    verification:
+      status: verified
+      last_checked: "2026-12-13"
+    licensing:
+      declared_license: null
+      redistribution: "unknown"
+    references:
+      - title: GreyCTF 2025 public challenge repository
+        url: https://github.com/NUSGreyhats/greyctf25-challs-public
+        type: official_repository
+        accessed: "2026-12-13"
+    notes: >-
+      Organiser-published challenge sources and solutions. Every challenge in this
+      edition of the archive was located against this repository; copied files that
+      match it byte-for-byte are marked checksum_verified in challenge.yaml.
+
+  - schema_version: "1.0"
+    id: greyctf-2026-public
+    name: GreyCTF 2026 public challenge repository
+    source:
+      type: git
+      url: https://github.com/NUSGreyhats/greyctf26-challs-public
+      owner: NUSGreyhats
+      repository: greyctf26-challs-public
+      branch: main
+      commit: 48823817e313df0ed74ba1b24d16e9fe793ab45e
+      path: quals
+    maintainer:
+      type: organization
+      name: NUS Greyhats
+      url: https://github.com/NUSGreyhats
+    competition_id: grey-cat-the-flag
+    edition_year: 2026
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-13"
+    content_types:
+      - challenge_materials
+      - solutions
+    challenge_count: 35
+    categories:
+      - ai
+      - crypto
+      - ezpz
+      - forensics
+      - misc
+      - pwn
+      - rev
+      - web
+    verification:
+      status: verified
+      last_checked: "2026-12-13"
+    licensing:
+      declared_license: null
+      redistribution: "unknown"
+    references:
+      - title: GreyCTF 2026 public challenge repository
+        url: https://github.com/NUSGreyhats/greyctf26-challs-public
+        type: official_repository
+        accessed: "2026-12-13"
+    notes: >-
+      Organiser-published challenge sources and solutions. Every challenge in this
+      edition of the archive was located against this repository; copied files that
+      match it byte-for-byte are marked checksum_verified in challenge.yaml.
+
+  - schema_version: "1.0"
+    id: seetf-2022-public
+    name: SEETF 2022 public challenge repository
+    source:
+      type: git
+      url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public
+      owner: Social-Engineering-Experts
+      repository: SEETF-2022-Public
+      branch: main
+      commit: 68714374f3d316a6cb89357e8149f85a89c2c78c
+      path: .
+    maintainer:
+      type: organization
+      name: Social Engineering Experts
+      url: https://github.com/Social-Engineering-Experts
+    competition_id: seetf
+    edition_year: 2022
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-13"
+    content_types:
+      - challenge_materials
+      - solutions
+    challenge_count: 56
+    categories:
+      - crypto
+      - forensics
+      - misc
+      - osint
+      - pwn
+      - reversing
+      - smart-contracts
+      - web
+    verification:
+      status: verified
+      last_checked: "2026-12-13"
+    licensing:
+      declared_license: "GPL-3.0"
+      redistribution: "permitted"
+    references:
+      - title: SEETF 2022 public challenge repository
+        url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public
+        type: official_repository
+        accessed: "2026-12-13"
+    notes: >-
+      Organiser-published challenge sources and solutions. Every challenge in this
+      edition of the archive was located against this repository; copied files that
+      match it byte-for-byte are marked checksum_verified in challenge.yaml.
+
+  - schema_version: "1.0"
+    id: seetf-2023-public
+    name: SEETF 2023 public challenge repository
+    source:
+      type: git
+      url: https://github.com/Social-Engineering-Experts/SEETF-2023-Public
+      owner: Social-Engineering-Experts
+      repository: SEETF-2023-Public
+      branch: main
+      commit: 2588dd0358cb83c8e7c6eb63743c2fe90e35a5b1
+      path: challs
+    maintainer:
+      type: organization
+      name: Social Engineering Experts
+      url: https://github.com/Social-Engineering-Experts
+    competition_id: seetf
+    edition_year: 2023
+    round_id: null
+    access:
+      visibility: public
+      access_date: "2026-12-13"
+    content_types:
+      - challenge_materials
+      - solutions
+    challenge_count: 52
+    categories:
+      - crypto
+      - misc
+      - pwn
+      - re
+      - seetf-evm-infra
+      - web
+    verification:
+      status: verified
+      last_checked: "2026-12-13"
+    licensing:
+      declared_license: "GPL-3.0"
+      redistribution: "permitted"
+    references:
+      - title: SEETF 2023 public challenge repository
+        url: https://github.com/Social-Engineering-Experts/SEETF-2023-Public
+        type: official_repository
+        accessed: "2026-12-13"
+    notes: >-
+      Organiser-published challenge sources and solutions. Every challenge in this
+      edition of the archive was located against this repository; copied files that
+      match it byte-for-byte are marked checksum_verified in challenge.yaml.

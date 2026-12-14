@@ -24,10 +24,11 @@ provenance:
   original_path: ctfs/GreyCatTheFlag/2025/pwn/Infinite_Connect_Four
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
   modifications: []
-  omissions: []
+  omissions:
+  - 5 local file(s) are not the organiser repository's bytes at this path (dist-infinite_connect_four.zip:dist-infinite_connect_four/infinite_connect_four, dist-infinite_connect_four.zip:dist-infinite_connect_four/infinite_connect_four.c, dist-infinite_connect_four.zip:dist-infinite_connect_four/ld-linux-x86-64.so.2); content came from the earlier sajjadium archive import.
   checksum_verified: false
   checksums: []
 licensing:
@@ -41,6 +42,10 @@ environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf25-challs-public/tree/8d20a523175ca7f553398f83ae2ad4d47fdae6c7/qualifiers/pwn/infinite_connect_four
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
 notes: null

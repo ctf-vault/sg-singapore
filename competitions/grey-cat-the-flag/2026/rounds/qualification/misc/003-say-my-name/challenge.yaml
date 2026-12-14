@@ -24,10 +24,11 @@ provenance:
   original_path: ctfs/GreyCatTheFlag/2026/Quals/misc/Say_My_Name
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
   modifications: []
-  omissions: []
+  omissions:
+  - 1 local file(s) are not the organiser repository's bytes at this path (README.md); content came from the earlier sajjadium archive import.
   checksum_verified: false
   checksums: []
 licensing:
@@ -41,6 +42,10 @@ environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf26-challs-public/tree/48823817e313df0ed74ba1b24d16e9fe793ab45e/quals/ezpz/say_my_name
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
 notes: null

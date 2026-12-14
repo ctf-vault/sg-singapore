@@ -1,42 +1,54 @@
-schema_version: "1.0"
+schema_version: '1.0'
 id: grey-cat-the-flag
 name: Grey Cat The Flag
-country: "SG"
+country: SG
 organizer:
   name: NUS Greyhats
   website: https://nusgreyhats.org
 website: https://ctf.nusgreyhats.org
-description: >-
-  Grey Cat The Flag is an annual Capture-the-Flag competition hosted by NUS
-  Greyhats, with support from the National Cybersecurity R&D Lab (NCL). The
-  archive contains 5 edition(s), from 2022 to 2026.
+description: Grey Cat The Flag is an annual Capture-the-Flag competition hosted by NUS Greyhats, with support from the National Cybersecurity R&D Lab (NCL). The archive contains 5 edition(s), from 2022 to 2026.
 metadata:
   established_year: 2022
   recurring: true
   formats:
-    - jeopardy
+  - jeopardy
 status: active
 verification: verified
 references:
-  - title: Grey Cat The Flag
-    url: https://ctf.nusgreyhats.org/
-    type: official_website
-    accessed: "2026-12-12"
-  - title: NUS Greyhats
-    url: https://nusgreyhats.org/
-    type: official_website
-    accessed: "2026-12-12"
-  - title: CTFtime competition page
-    url: https://ctftime.org/ctf/778/
-    type: third_party_archive
-    accessed: "2026-12-05"
-  - title: Archive directory
-    url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GreyCatTheFlag
-    type: third_party_archive
-    accessed: "2026-12-05"
-notes: >-
-  Official site confirms NUS Greyhats as host and NCL support. Past winners on
-  the official site evidence 2022-2025 editions; edition-level details were added
-  only where directly evidenced. Challenge materials for every edition were
-  imported from sajjadium/ctf-archives; the qualifiers round is archived as
-  round id `qualification` in every year.
+- title: Grey Cat The Flag
+  url: https://ctf.nusgreyhats.org/
+  type: official_website
+  accessed: '2026-12-12'
+- title: NUS Greyhats
+  url: https://nusgreyhats.org/
+  type: official_website
+  accessed: '2026-12-12'
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/778/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GreyCatTheFlag
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: GreyCTF 2022 public challenge repository
+  url: https://github.com/NUSGreyhats/greyctf-2022-public
+  type: official_repository
+  accessed: '2026-12-13'
+- title: GreyCTF 2023 public challenge repository
+  url: https://github.com/NUSGreyhats/greyctf23-challs-public
+  type: official_repository
+  accessed: '2026-12-13'
+- title: GreyCTF 2024 public challenge repository
+  url: https://github.com/NUSGreyhats/greyctf24-challs-public
+  type: official_repository
+  accessed: '2026-12-13'
+- title: GreyCTF 2025 public challenge repository
+  url: https://github.com/NUSGreyhats/greyctf25-challs-public
+  type: official_repository
+  accessed: '2026-12-13'
+- title: GreyCTF 2026 public challenge repository
+  url: https://github.com/NUSGreyhats/greyctf26-challs-public
+  type: official_repository
+  accessed: '2026-12-13'
+notes: Official site confirms NUS Greyhats as host and NCL support. Past winners on the official site evidence 2022-2025 editions; edition-level details were added only where directly evidenced. Challenge materials for every edition were imported from sajjadium/ctf-archives; the qualifiers round is archived as round id `qualification` in every year. Organiser challenge repositories (see references) are the primary source for the archived materials; records whose files match those repositories are marked checksum_verified.

@@ -13,7 +13,7 @@ dates:
   start: '2026-06-27'
   end: '2026-06-28'
 statistics:
-  challenge_count: null
+  challenge_count: 0
   participant_count: null
 references:
 - title: Grey Cat The Flag

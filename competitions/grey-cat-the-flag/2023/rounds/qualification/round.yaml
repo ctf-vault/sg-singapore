@@ -13,7 +13,7 @@ dates:
   start: '2023-05-19'
   end: '2023-05-21'
 statistics:
-  challenge_count: 27
+  challenge_count: 34
   participant_count: 64
 references:
 - title: CTFtime event 1938

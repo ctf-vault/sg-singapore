@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2025-main-osint-004
+name: red-flag-recon
+slug: 004-red-flag-recon
+original_name: red_flag_recon
+competition_id: grey-cat-the-flag
+edition_year: 2025
+division_id: null
+round_id: main
+category: osint
+original_category: osint
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: NUSGreyhats/greyctf25-challs-public
+  commit: 8d20a523175ca7f553398f83ae2ad4d47fdae6c7
+  original_path: qualifiers/osint/red_flag_recon
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - solve moved to solvers/grey-cat-the-flag/2025/rounds/main/osint/004-red-flag-recon/solve (solver/writeup material).
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf25-challs-public/tree/8d20a523175ca7f553398f83ae2ad4d47fdae6c7/qualifiers/osint/red_flag_recon
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2026-qualification-rev-007
+name: gopher-adventure
+slug: 007-gopher-adventure
+original_name: gopher-adventure
+competition_id: grey-cat-the-flag
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: NUSGreyhats/greyctf26-challs-public
+  commit: 48823817e313df0ed74ba1b24d16e9fe793ab45e
+  original_path: quals/rev/gopher-adventure
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - solve moved to solvers/grey-cat-the-flag/2026/rounds/qualification/rev/007-gopher-adventure/solve (solver/writeup material).
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf26-challs-public/tree/48823817e313df0ed74ba1b24d16e9fe793ab45e/quals/rev/gopher-adventure
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

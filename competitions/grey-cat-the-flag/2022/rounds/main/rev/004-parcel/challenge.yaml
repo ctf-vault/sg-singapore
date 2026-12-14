@@ -28,7 +28,7 @@ preservation:
   modified: false
   modifications: []
   omissions: []
-  checksum_verified: false
+  checksum_verified: true
   checksums: []
 licensing:
   declared_license: null
@@ -41,6 +41,10 @@ environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf-2022-public/tree/c8d74ef2c425bfc28e8a78d72cc525d9d1a16d5a/challenges/ezpz/parcel
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
 notes: null

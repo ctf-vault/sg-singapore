@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: seetf-2022-main-osint-003
+name: huh-where
+slug: 003-huh-where
+original_name: Huh where
+competition_id: seetf
+edition_year: 2022
+division_id: null
+round_id: main
+category: osint
+original_category: osint
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: Social-Engineering-Experts/SEETF-2022-Public
+  commit: 68714374f3d316a6cb89357e8149f85a89c2c78c
+  original_path: osint/Huh where
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - solve moved to solvers/seetf/2022/rounds/main/osint/003-huh-where/solve (solver/writeup material).
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: GPL-3.0
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Social Engineering Experts (https://github.com/Social-Engineering-Experts/SEETF-2022-Public)
+  permission_reference: https://github.com/Social-Engineering-Experts/SEETF-2022-Public/blob/68714374f3d316a6cb89357e8149f85a89c2c78c/LICENSE
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public/tree/68714374f3d316a6cb89357e8149f85a89c2c78c/osint/Huh where
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

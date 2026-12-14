@@ -10,7 +10,7 @@ dates:
   end: '2022-06-05'
 statistics:
   participant_count: null
-  challenge_count: 32
+  challenge_count: 55
 references:
 - title: SEETF 2022 (CTFtime)
   url: https://ctftime.org/event/1543

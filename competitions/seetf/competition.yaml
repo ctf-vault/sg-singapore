@@ -1,48 +1,50 @@
-schema_version: "1.0"
+schema_version: '1.0'
 id: seetf
 name: SEETF
-country: "SG"
+country: SG
 organizer:
   name: Social Engineering Experts
   website: https://seetf.sg/
 website: https://seetf.sg/
-description: >-
-  SEETF is a cybersecurity Capture The Flag competition hosted by Social
-  Engineering Experts, a Singapore-based CTF team/community.
+description: SEETF is a cybersecurity Capture The Flag competition hosted by Social Engineering Experts, a Singapore-based CTF team/community.
 metadata:
   established_year: 2022
   recurring: null
   formats:
-    - jeopardy
+  - jeopardy
 status: inactive
 verification: corroborated
 references:
-  - title: SEETF (official site)
-    url: https://seetf.sg/
-    type: official_website
-    accessed: "2026-12-13"
-  - title: SEETF 2022 (CTFtime)
-    url: https://ctftime.org/event/1543
-    type: other
-    accessed: "2026-12-13"
-  - title: SEETF 2023 (CTFtime)
-    url: https://ctftime.org/event/1828
-    type: other
-    accessed: "2026-12-13"
-  - title: Social Engineering Experts (GitHub)
-    url: https://github.com/Social-Engineering-Experts
-    type: other
-    accessed: "2026-12-13"
-  - title: CTFtime competition page
-    url: https://ctftime.org/ctf/718/
-    type: third_party_archive
-    accessed: "2026-12-05"
-  - title: Archive directory
-    url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SEETF
-    type: third_party_archive
-    accessed: "2026-12-05"
-notes: >-
-  CTFtime and official repositories confirm SEETF 2022 and SEETF 2023 were
-  hosted by Social Engineering Experts. The organiser is a Singapore-based
-  team/community; organiser legal entity details are not recorded. Challenge
-  materials for 2022 and 2023 were imported from sajjadium/ctf-archives.
+- title: SEETF (official site)
+  url: https://seetf.sg/
+  type: official_website
+  accessed: '2026-12-13'
+- title: SEETF 2022 (CTFtime)
+  url: https://ctftime.org/event/1543
+  type: other
+  accessed: '2026-12-13'
+- title: SEETF 2023 (CTFtime)
+  url: https://ctftime.org/event/1828
+  type: other
+  accessed: '2026-12-13'
+- title: Social Engineering Experts (GitHub)
+  url: https://github.com/Social-Engineering-Experts
+  type: other
+  accessed: '2026-12-13'
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/718/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SEETF
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: SEETF 2022 public challenge repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public
+  type: official_repository
+  accessed: '2026-12-13'
+- title: SEETF 2023 public challenge repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2023-Public
+  type: official_repository
+  accessed: '2026-12-13'
+notes: CTFtime and official repositories confirm SEETF 2022 and SEETF 2023 were hosted by Social Engineering Experts. The organiser is a Singapore-based team/community; organiser legal entity details are not recorded. Challenge materials for 2022 and 2023 were imported from sajjadium/ctf-archives. Organiser challenge repositories (see references) are the primary source for the archived materials; records whose files match those repositories are marked checksum_verified.

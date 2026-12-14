@@ -10,7 +10,7 @@ dates:
   end: '2023-06-12'
 statistics:
   participant_count: null
-  challenge_count: 41
+  challenge_count: 64
 references:
 - title: SEETF 2023 (CTFtime)
   url: https://ctftime.org/event/1828

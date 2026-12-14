@@ -17,30 +17,35 @@ tags: []
 authors: []
 organization: null
 provenance:
-  archive_id: null
+  archive_id: cf-archives-seetf-2022
   source_type: git
-  repository: https://github.com/sajjadium/ctf-archives
-  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/SEETF/2022/rev/babyreeee
+  repository: https://github.com/Social-Engineering-Experts/SEETF-2022-Public
+  commit: 68714374f3d316a6cb89357e8149f85a89c2c78c
+  original_path: reversing/babyreeee
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
   modifications: []
-  omissions: []
+  omissions:
+  - 1 local file(s) are not the organiser repository's bytes at this path (chall); content came from the earlier sajjadium archive import.
   checksum_verified: false
   checksums: []
 licensing:
-  declared_license: null
+  declared_license: GPL-3.0
   copyright_holder: null
-  redistribution: unknown
-  attribution_required: null
-  attribution: null
-  permission_reference: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Social Engineering Experts (https://github.com/Social-Engineering-Experts/SEETF-2022-Public)
+  permission_reference: https://github.com/Social-Engineering-Experts/SEETF-2022-Public/blob/68714374f3d316a6cb89357e8149f85a89c2c78c/LICENSE
 environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public/tree/68714374f3d316a6cb89357e8149f85a89c2c78c/reversing/babyreeee
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
-notes: null
+notes: Imported from the organiser repository. The original/ directory was carried over from the earlier sajjadium archive import and holds a subset of the upstream folder (1/5 files); the full source and solutions remain at the upstream path.

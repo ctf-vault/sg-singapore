@@ -13,7 +13,7 @@ dates:
   start: '2022-06-06'
   end: '2022-06-10'
 statistics:
-  challenge_count: 20
+  challenge_count: 58
   participant_count: 31
 references:
 - title: CTFtime event 1643

@@ -24,23 +24,28 @@ provenance:
   original_path: ctfs/SEETF/2022/pwn/4mats
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
   modifications: []
-  omissions: []
+  omissions:
+  - 2 local file(s) are not the organiser repository's bytes at this path (vuln, vuln.c); content came from the earlier sajjadium archive import.
   checksum_verified: false
   checksums: []
 licensing:
-  declared_license: null
+  declared_license: GPL-3.0
   copyright_holder: null
-  redistribution: unknown
-  attribution_required: null
-  attribution: null
-  permission_reference: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Social Engineering Experts (https://github.com/Social-Engineering-Experts/SEETF-2022-Public)
+  permission_reference: https://github.com/Social-Engineering-Experts/SEETF-2022-Public/blob/68714374f3d316a6cb89357e8149f85a89c2c78c/LICENSE
 environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2022-Public/tree/68714374f3d316a6cb89357e8149f85a89c2c78c/pwn/4mats
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
 notes: null

@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2024-qualification-web-006
+name: beautiful-styles
+slug: 006-beautiful-styles
+original_name: beautiful-styles
+competition_id: grey-cat-the-flag
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: NUSGreyhats/greyctf24-challs-public
+  commit: d94d6db2149184fbfafd75cb9f0a96d1dd2b88d8
+  original_path: quals/web/beautiful-styles
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf24-challs-public/tree/d94d6db2149184fbfafd75cb9f0a96d1dd2b88d8/quals/web/beautiful-styles
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

@@ -13,7 +13,7 @@ dates:
   start: '2025-05-31'
   end: '2025-06-01'
 statistics:
-  challenge_count: 30
+  challenge_count: 33
   participant_count: 111
 references:
 - title: CTFtime event 2765

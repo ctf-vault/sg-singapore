@@ -10,7 +10,7 @@ dates:
   end: '2026-06-28'
 statistics:
   participant_count: null
-  challenge_count: 31
+  challenge_count: 38
 references:
 - title: Grey Cat The Flag
   url: https://ctf.nusgreyhats.org/

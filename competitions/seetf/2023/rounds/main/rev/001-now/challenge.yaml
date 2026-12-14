@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: seetf-2023-main-rev-001
+name: now
+slug: 001-now
+original_name: NOW
+competition_id: seetf
+edition_year: 2023
+division_id: null
+round_id: main
+category: rev
+original_category: re
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: Social-Engineering-Experts/SEETF-2023-Public
+  commit: 2588dd0358cb83c8e7c6eb63743c2fe90e35a5b1
+  original_path: challs/re/NOW
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - sol moved to solvers/seetf/2023/rounds/main/rev/001-now/sol (solver/writeup material).
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: GPL-3.0
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Social Engineering Experts (https://github.com/Social-Engineering-Experts/SEETF-2023-Public)
+  permission_reference: https://github.com/Social-Engineering-Experts/SEETF-2023-Public/blob/2588dd0358cb83c8e7c6eb63743c2fe90e35a5b1/LICENSE
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/Social-Engineering-Experts/SEETF-2023-Public/tree/2588dd0358cb83c8e7c6eb63743c2fe90e35a5b1/challs/re/NOW
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

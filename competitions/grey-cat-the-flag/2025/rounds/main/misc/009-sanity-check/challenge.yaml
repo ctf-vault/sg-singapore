@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2025-main-misc-009
+name: sanity-check
+slug: 009-sanity-check
+original_name: Sanity Check
+competition_id: grey-cat-the-flag
+edition_year: 2025
+division_id: null
+round_id: main
+category: misc
+original_category: welcome
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: NUSGreyhats/greyctf25-challs-public
+  commit: 8d20a523175ca7f553398f83ae2ad4d47fdae6c7
+  original_path: qualifiers/welcome/Sanity Check
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf25-challs-public/tree/8d20a523175ca7f553398f83ae2ad4d47fdae6c7/qualifiers/welcome/Sanity Check
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

@@ -24,10 +24,11 @@ provenance:
   original_path: ctfs/GreyCatTheFlag/2024/Quals/crypto/PRG
 preservation:
   path: original/
-  original_structure: true
+  original_structure: false
   modified: false
   modifications: []
-  omissions: []
+  omissions:
+  - 1 local file(s) are not the organiser repository's bytes at this path (README.md); content came from the earlier sajjadium archive import.
   checksum_verified: false
   checksums: []
 licensing:
@@ -41,6 +42,10 @@ environment:
   type: null
   services: []
   requirements: []
-references: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf24-challs-public/tree/d94d6db2149184fbfafd75cb9f0a96d1dd2b88d8/quals/crypto/PRG
+  type: official_repository
+  accessed: '2026-12-13'
 verification: unverified
 notes: null

@@ -1,0 +1,52 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2022-main-crypto-008
+name: dot
+slug: 008-dot
+original_name: dot
+competition_id: grey-cat-the-flag
+edition_year: 2022
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: NUSGreyhats/greyctf-2022-public
+  commit: c8d74ef2c425bfc28e8a78d72cc525d9d1a16d5a
+  original_path: challenges/crypto/dot
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - sol.sage moved to solvers/grey-cat-the-flag/2022/rounds/main/crypto/008-dot/sol.sage (solver/writeup material).
+  - sol.sage.py moved to solvers/grey-cat-the-flag/2022/rounds/main/crypto/008-dot/original/sol.sage.py (Sage-generated Python for the solver).
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf-2022-public/tree/c8d74ef2c425bfc28e8a78d72cc525d9d1a16d5a/challenges/crypto/dot
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

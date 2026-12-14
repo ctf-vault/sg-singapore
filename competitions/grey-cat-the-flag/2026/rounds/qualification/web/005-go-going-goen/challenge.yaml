@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2026-qualification-web-005
+name: go-going-goen
+slug: 005-go-going-goen
+original_name: go_going_goen
+competition_id: grey-cat-the-flag
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: NUSGreyhats/greyctf26-challs-public
+  commit: 48823817e313df0ed74ba1b24d16e9fe793ab45e
+  original_path: quals/web/go_going_goen
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - solve moved to solvers/grey-cat-the-flag/2026/rounds/qualification/web/005-go-going-goen/solve (solver/writeup material).
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf26-challs-public/tree/48823817e313df0ed74ba1b24d16e9fe793ab45e/quals/web/go_going_goen
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null

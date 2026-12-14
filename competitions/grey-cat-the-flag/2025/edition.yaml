@@ -10,7 +10,7 @@ dates:
   end: null
 statistics:
   participant_count: null
-  challenge_count: 30
+  challenge_count: 33
 references:
 - title: Grey Cat The Flag (past winners list includes 2025)
   url: https://ctf.nusgreyhats.org/

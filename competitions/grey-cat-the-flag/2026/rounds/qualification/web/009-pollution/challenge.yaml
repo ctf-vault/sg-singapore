@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: grey-cat-the-flag-2026-qualification-web-009
+name: Pollution
+slug: 009-pollution
+original_name: Pollution
+competition_id: grey-cat-the-flag
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/GreyCatTheFlag/2026/Quals/web/Pollution
+preservation:
+  path: original/
+  original_structure: false
+  modified: false
+  modifications: []
+  omissions:
+  - 24 local file(s) are not the organiser repository's bytes at this path (README.md, dist-pollution.zip:dist-pollution/service/seed.js, dist-pollution.zip:dist-pollution/service/db.js); content came from the earlier sajjadium archive import.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organiser challenge repository
+  url: https://github.com/NUSGreyhats/greyctf26-challs-public/tree/48823817e313df0ed74ba1b24d16e9fe793ab45e/quals/ezpz/pollution
+  type: official_repository
+  accessed: '2026-12-13'
+verification: unverified
+notes: null
