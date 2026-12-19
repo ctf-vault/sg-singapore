@@ -1,0 +1,12 @@
+{
+    "name": "secure notes",
+    "author": "Bowen",
+    "category": "web",
+    "difficulty": "hard",
+    "description": "I made a note taking system that uses the sharedstorage API. I can't seem to get my notes out tho...\n\nThe flag follows the format of `LNC25\\{[a-z_]+\\}`.",
+    "discord": "bo.wen",
+    "flag": "LNC25{sharing_is_caring}",
+    "port": 8000,
+    "service": "http",
+    "displayed_description": "I made a note taking system that uses the sharedstorage API. I can't seem to get my notes out tho...\n\nThe flag follows the format of `LNC25\\{[a-z_]+\\}`.\n\n`http://chal1.lagncra.sh:8276/`\n\n`http://chal2.lagncra.sh:8276/`"
+}

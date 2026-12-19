@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-forensics-003
+name: Secure The Network
+slug: 003-secure-the-network
+original_name: Secure The Network
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: Our security subsystems detected some unusual traffic passing through our network, appearing to be a potential data exfiltration by malicious insiders. Analyze the network capture and figure out what the insiders are sending out
+difficulty:
+  value: easy
+  source: organizer
+tags: []
+authors:
+- name: Ryo Soikutsu
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/forensics/Secure The Network
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

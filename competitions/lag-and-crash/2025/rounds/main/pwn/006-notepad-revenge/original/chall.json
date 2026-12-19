@@ -1,0 +1,12 @@
+{
+    "name": "Notepad Revenge",
+    "author": "whywhy",
+    "category": "pwn",
+    "difficulty": "medium",
+    "description": "i see u hack my notepad i say no!! no more freebie!!!!",
+    "discord": "slowpoked",
+    "flag": "LNC25{Y0UV3_G0T_G0T_H3H3H3H3HEHE3H3HEHEH3HHEHE}",
+    "port": 5000,
+    "service": "netcat",
+    "displayed_description": "i see u hack my notepad i say no!! no more freebie!!!!\n\n`nc chal1.lagncra.sh 8443`\n\n`nc chal2.lagncra.sh 8443`"
+}

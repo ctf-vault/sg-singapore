@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-web-002
+name: every flag
+slug: 002-every-flag
+original_name: every flag
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: Looks like someone leaked all the flags under 64 characters! I bet you can't find mine at index `10941413769315357217397039591847663286726867611759942474129155219182958797137888157553105496655320663` :P
+difficulty:
+  value: medium
+  source: organizer
+tags: []
+authors:
+- name: Bowen
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/web/every-flag
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

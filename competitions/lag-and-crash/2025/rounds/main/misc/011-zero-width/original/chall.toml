@@ -1,0 +1,22 @@
+# Challenge Metadata File (version 0.1)
+# This file is machine generated. DO NOT EDIT unless you know what you are doing.
+# If you want to create or edit a challenge, use the CLI instead.
+
+version = "0.1"
+
+[challenge]
+author = "ian"
+category = "misc"
+description = "Hey just a heads up... `LNC25​‌​​‌‌​​​‌​​‌‌‌​​‌​​​​‌‌​​‌‌​​‌​​​‌‌​‌​‌​‌‌‌‌​‌‌​‌‌‌‌​‌​​‌‌​​‌​‌​‌‌‌​​‌​​​‌‌{redH​​​​​‌​‌‌‌‌‌​​‌‌​​​​​‌‌‌​​‌​​‌​‌‌‌‌‌​‌‌​‌​​​​​‌‌​​‌‌​‌​‌​​‌​​​‌‌​​​​​‌‌‌‌‌​‌erring}` is not the flag.\n"
+difficulty = "medium"
+name = "0 Width"
+folder_name = "zero_width"
+files = ["dist/result.txt"]
+
+[challenge.extras]
+discord = "abcde4437"
+polytechnic = "Temasek Polytechnic"
+
+[[challenge.flags]]
+flag = "LNC25{zer0_0r_h3R0}"
+case_insensitive = true

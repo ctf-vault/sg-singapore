@@ -1,0 +1,12 @@
+{
+    "name": "ligma nuts",
+    "author": "Bowen",
+    "category": "misc",
+    "difficulty": "medium",
+    "description": "exec anything under or equal to 5 characters (twice)!",
+    "discord": "bo.wen",
+    "flag": "LNC25{python_does_nfkc_normalisation}",
+    "port": 1337,
+    "service": "netcat",
+    "displayed_description": "exec anything under or equal to 5 characters (twice)!\n\n`nc chal1.lagncra.sh 8338`\n\n`nc chal2.lagncra.sh 8338`"
+}

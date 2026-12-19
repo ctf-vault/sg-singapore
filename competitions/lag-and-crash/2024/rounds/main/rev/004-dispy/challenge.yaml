@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-rev-004
+name: dispy
+slug: 004-dispy
+original_name: dispy
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: rev
+original_category: re
+description: Help my pyton code no wrk!! I heard you guys are really good with assembly so Ima send it 2 u... I used dis online tool called pycdas i think...
+difficulty:
+  value: Medium
+  source: organizer
+tags: []
+authors:
+- name: Warri
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/re/dispy
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

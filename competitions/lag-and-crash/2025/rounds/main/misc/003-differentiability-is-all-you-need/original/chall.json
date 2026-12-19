@@ -1,0 +1,12 @@
+{
+    "name": "differentiability is all you need",
+    "author": "Bowen",
+    "category": "misc",
+    "difficulty": "hard",
+    "description": "I wrote an application that uses an AI model to check if a password is correct! I trained it so that only a specific string of characters will score 1, everything else would socore 0 or close to 0. I'm sure no one can figure out the password... right?",
+    "discord": "bo.wen",
+    "flag": "LNC25{1_c4nt_5pell_adv3r5ar1al}",
+    "port": 5000,
+    "service": "http",
+    "displayed_description": "I wrote an application that uses an AI model to check if a password is correct! I trained it so that only a specific string of characters will score 1, everything else would socore 0 or close to 0. I'm sure no one can figure out the password... right?\n\n`http://chal1.lagncra.sh:8295/`\n\n`http://chal2.lagncra.sh:8295/`"
+}

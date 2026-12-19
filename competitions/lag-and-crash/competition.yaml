@@ -1,42 +1,42 @@
-schema_version: "1.0"
+schema_version: '1.0'
 id: lag-and-crash
 name: Lag and Crash
-country: "SG"
+country: SG
 organizer:
   name: Interpoly
   website: null
 website: https://lagncra.sh/
-description: >-
-  Lag and Crash is a Singapore-based Capture The Flag competition for
-  pre-university/polytechnic participants, featuring jeopardy-style qualifiers
-  and finals. The archive contains 1 edition(s), from 2026 to 2026.
+description: Lag and Crash is a Singapore-based Capture The Flag competition for pre-university/polytechnic participants, featuring jeopardy-style CTF challenges. The archive contains 3 edition(s), from 2024 to 2026.
 metadata:
-  established_year: 2026
+  established_year: 2024
   recurring: null
   formats:
-    - jeopardy
+  - jeopardy
 status: active
 verification: needs_scope_review
 references:
-  - title: Lag and Crash (official site)
-    url: https://lagncra.sh/
-    type: official_website
-    accessed: "2026-12-13"
-  - title: CTFtime competition page
-    url: https://ctftime.org/ctf/1513/
-    type: third_party_archive
-    accessed: "2026-12-05"
-  - title: CTFtime event 3165
-    url: https://ctftime.org/event/3165/
-    type: third_party_archive
-    accessed: "2026-12-05"
-  - title: Archive directory
-    url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LagNCrash
-    type: third_party_archive
-    accessed: "2026-12-05"
-notes: >-
-  Official site confirms Lag and Crash as a Singapore inter-polytechnic
-  cybersecurity competition with jeopardy qualifiers and King of the Hill
-  finals (as of the 6.0 site). CTFtime names Interpoly as the 2026 organiser;
-  edition history beyond 2026 was not confirmed from an official organiser page.
-  2026 challenge materials were imported from sajjadium/ctf-archives.
+- title: Lag and Crash (official site)
+  url: https://lagncra.sh/
+  type: official_website
+  accessed: '2026-12-13'
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1513/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3165
+  url: https://ctftime.org/event/3165/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/LagNCrash
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Lag and Crash 2024 challenge repository
+  url: https://github.com/Lag-and-Crash/2024
+  type: official_repository
+  accessed: '2026-12-14'
+- title: Lag and Crash 2025 public challenge repository
+  url: https://github.com/Lag-and-Crash/2025-public
+  type: official_repository
+  accessed: '2026-12-14'
+notes: Official site confirms Lag and Crash as a Singapore inter-polytechnic cybersecurity competition with jeopardy qualifiers and King of the Hill finals (as of the 6.0 site). CTFtime names Interpoly as the 2026 organiser; edition history beyond 2026 was not confirmed from an official organiser page. 2026 challenge materials were imported from sajjadium/ctf-archives. 2024 (Lag and Crash 4.0) and 2025 (Lag and Crash 5.0) challenge materials were imported from the official Lag-and-Crash/2024 and Lag-and-Crash/2025-public GitHub repositories; exact event dates and full edition history before 2024 were not confirmed from official sources.

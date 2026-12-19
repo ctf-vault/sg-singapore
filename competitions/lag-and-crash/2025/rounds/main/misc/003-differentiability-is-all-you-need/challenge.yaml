@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-misc-003
+name: differentiability is all you need
+slug: 003-differentiability-is-all-you-need
+original_name: differentiability is all you need
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: I wrote an application that uses an AI model to check if a password is correct! I trained it so that only a specific string of characters will score 1, everything else would socore 0 or close to 0. I'm sure no one can figure out the password... right?
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: Bowen
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/misc/differentiability is all you need
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,12 @@
+{
+    "name": "Multilingual Cache",
+    "author": "Hayden",
+    "category": "web",
+    "difficulty": "hard",
+    "description": "The City of Tomorrow has recently updated its website to support chinese, what could go wrong? Your task is to find the admin's cookies (document.cookie).",
+    "discord": "superweeb6969",
+    "flag": "LNC25{m0lt1l1ngual_c@che_p01son1ng}",
+    "port": 5000,
+    "service": "http",
+    "displayed_description": "The City of Tomorrow has recently updated its website to support chinese, what could go wrong? Your task is to find the admin's cookies (document.cookie).\n\n`http://chal1.lagncra.sh:8426/`\n\n`http://chal2.lagncra.sh:8426/`"
+}

@@ -1,0 +1,12 @@
+{
+    "name": "quickmaf",
+    "author": "kairos",
+    "category": "misc",
+    "difficulty": "easy",
+    "description": "two plus two is four",
+    "discord": "kairostay",
+    "flag": "LNC25{d1d_y0u_ch34t_in_d1s_m4f_t35t}",
+    "port": 1337,
+    "service": "netcat",
+    "displayed_description": "two plus two is four\n\n`nc chal1.lagncra.sh 8642`\n\n`nc chal2.lagncra.sh 8642`"
+}

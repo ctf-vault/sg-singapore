@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-forensics-004
+name: Audiophile
+slug: 004-audiophile
+original_name: Audiophile
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: I love listening to music! did you know that while MP3 files are compressed and smaller, while WAV files are uncompressed and larger? Many people can't hear the difference but I certainly can!
+difficulty:
+  value: Easy
+  source: organizer
+tags: []
+authors:
+- name: Jun Jie
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/forensics/Audiophile
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

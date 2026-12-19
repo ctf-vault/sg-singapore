@@ -1,0 +1,9 @@
+{
+    "name": "dontfindme",
+    "author": "kairos",
+    "category": "osint",
+    "difficulty": "easy",
+    "description": "intel sources found a group of threat actors staking out at a condominium somewhere in singapore. the traffic from an access point belonging to them has been discovered. tell us where they are hiding! \n\nflag format: `LNC25{place_with_underscores}`. for example, if the location found is parc oasis, the flag would be `LNC25{parc_oasis}`",
+    "discord": "kairostay",
+    "flag": "LNC25{a_treasure_trove}"
+}

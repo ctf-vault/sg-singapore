@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-pwn-008
+name: Trump Dating Simulator
+slug: 008-trump-dating-simulator
+original_name: Trump Dating Simulator
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: After Trump broke up with Elon Musk, he was left feeling so lonely. A loneliness that is so lonely, the people might even get tired of being lonely. So he took to Truth Social to find a new date. It's your chance to become the head of DOGE!
+difficulty:
+  value: easy
+  source: organizer
+tags: []
+authors:
+- name: Lucas
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/pwn/trump-dating-sim
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

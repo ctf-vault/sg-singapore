@@ -1,0 +1,12 @@
+{
+    "name": "Notepad",
+    "author": "whywhy",
+    "category": "pwn",
+    "difficulty": "medium",
+    "description": "I love taking notes in C",
+    "discord": "slowpoked",
+    "flag": "LNC25{n0t3pad_plu5_plu5}",
+    "port": 1337,
+    "service": "netcat",
+    "displayed_description": "I love taking notes in C\n\n`nc chal1.lagncra.sh 8923`\n\n`nc chal2.lagncra.sh 8923`"
+}

@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-rev-001
+name: ChooseOrDie
+slug: 001-chooseordie
+original_name: ChooseOrDie
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: rev
+original_category: re
+description: 'Deep in the shadows of a forgotten server, you uncover a chilling game: ChooseOrDie. Its sleek interface hides a deadly game, reminiscent of the cursed CURS>R from the film Choose or Die. Two buttons beckon—one offers a chance to play, the other a swift end. Every click feels like a gamble with fate. This is no ordinary program. It challenges you with a gauntlet of cryptic Yes/No questions, each one a piece of a sinister puzzle. Answer correctly, and you might unlock the hidden flag. Choose poorly, and the game terminates, leaving you in darkness. The stakes are high, and the path is shrouded in mystery. Can you outsmart the game and extract the flag? Alternative download link: https://mega.nz/file/z10HyZDR#J9DuNczfqq3XviKk9j3AZ3Tp7WvWLgYNHXhxeyhMWjs'
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: johnd
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/re/ChooseOrDie
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

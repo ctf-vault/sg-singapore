@@ -1,0 +1,15 @@
+{
+    "name": "Jenshin Impact: REVENGE",
+    "author": "Baba",
+    "category": "web",
+    "difficulty": "insane",
+    "description": "Baba felt bad for everyone for making the previous challenge so hard he made an even harder version of it. Totally intentional definitely not a stupid baba mistake.\n\nAll hail the Baba \nAlso FYI the intended solution has nothing to do with timing attacks\n~ Baba",
+    "discord": "badnamer1231",
+    "flag": "LNC25{8a8a_s0_6OD_d4mN_Dum8_H0w_hE_8EcoME_We8_d3VeL0PER}",
+    "port": 5000,
+    "service": "http",
+    "requirements": [
+        "Jenshin Impact"
+    ],
+    "displayed_description": "Baba felt bad for everyone for making the previous challenge so hard he made an even harder version of it. Totally intentional definitely not a stupid baba mistake.\n\nAll hail the Baba \nAlso FYI the intended solution has nothing to do with timing attacks\n~ Baba\n\n`http://chal1.lagncra.sh:8631/`\n\n`http://chal2.lagncra.sh:8631/`"
+}

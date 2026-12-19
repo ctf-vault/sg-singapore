@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-forensics-002
+name: Pelwersoul
+slug: 002-pelwersoul
+original_name: Pelwersoul
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: 'It started with a simple click — just another day, another download. Nothing out of the ordinary, or so it seemed. The file looked harmless enough, maybe even boring. But then things got... strange.
+
+  They say what you don’t know can’t hurt you — but they’ve clearly never opened this file.'
+difficulty:
+  value: insane
+  source: organizer
+tags: []
+authors:
+- name: johnd
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/forensics/Pelwersoul
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

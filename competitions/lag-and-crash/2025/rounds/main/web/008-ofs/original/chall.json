@@ -1,0 +1,12 @@
+{
+    "name": "ofs",
+    "author": "Bowen",
+    "category": "web",
+    "difficulty": "medium",
+    "description": "I wrote an application called OCaml File Server (OFS) to handle files for our custom backend!\nIt features state-of-the-art security features such as timing out attackers when they try to\naccess non existent files, a built-in anti-ddos mechanism! I'm sure no one can exploit this.",
+    "discord": "bo.wen",
+    "flag": "LNC25{t1m1ng_att4cks}",
+    "port": 8080,
+    "service": "http",
+    "displayed_description": "I wrote an application called OCaml File Server (OFS) to handle files for our custom backend!\nIt features state-of-the-art security features such as timing out attackers when they try to\naccess non existent files, a built-in anti-ddos mechanism! I'm sure no one can exploit this.\n\n`http://chal1.lagncra.sh:8763/`\n\n`http://chal2.lagncra.sh:8763/`"
+}

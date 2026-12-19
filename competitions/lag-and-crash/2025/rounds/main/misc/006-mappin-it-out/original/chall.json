@@ -1,0 +1,15 @@
+{
+    "name": "Mappin' it out",
+    "author": "Ian",
+    "category": "misc",
+    "difficulty": "easy",
+    "description": "The map will show us the way!\n\n[Note: make sure you wrap the flag with LNC25{} before submitting!]",
+    "discord": "abcde4437",
+    "flag": "LNC25{MAPPINX}",
+    "hints": [
+        {
+            "cost": 50,
+            "description": "Hey, these numbers kind of look like latitude and longitude coordinates! Maybe you can map them?"
+        }
+    ]
+}

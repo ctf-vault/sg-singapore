@@ -1,0 +1,9 @@
+{
+    "name": "symbolRev",
+    "author": "Ian",
+    "category": "re",
+    "difficulty": "easy",
+    "description": "This seems easy, wonder if the symbols can be removed in a binary?",
+    "discord": "abcde4437",
+    "flag": "LNC25{symb0l1sm_rev}"
+}

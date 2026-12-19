@@ -1,0 +1,12 @@
+{
+    "name": "webwebweb",
+    "author": "bowen",
+    "category": "re",
+    "difficulty": "medium",
+    "description": "Web... with assembly?",
+    "discord": "bo.wen",
+    "flag": "LNC25{g00fy_ahh_w4sm_chall3nge}",
+    "port": 80,
+    "service": "http",
+    "displayed_description": "Web... with assembly?\n\n`http://chal1.lagncra.sh:8868/`\n\n`http://chal2.lagncra.sh:8868/`"
+}

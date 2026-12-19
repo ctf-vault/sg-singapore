@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: 66
+  participant_count: null
+references:
+- title: Lag and Crash 5.0 public challenge repository
+  url: https://github.com/Lag-and-Crash/2025-public
+  type: official_repository
+  accessed: '2026-12-14'
+verification: corroborated
+notes: Single-round archive layout. The repository presents one challenge set and does not separate qualifier/final stages; closed/open were scoreboard categories, not separate challenge tracks in the source materials.

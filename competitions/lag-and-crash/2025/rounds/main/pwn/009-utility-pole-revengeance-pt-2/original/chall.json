@@ -1,0 +1,12 @@
+{
+    "name": "Utility Pole: Revengeance (Pt. 2)",
+    "author": "Kaligula",
+    "difficulty": "insane",
+    "category": "pwn",
+    "description": "ROP LLC.'s new data center is managed by sysadmin Jack, who spends all of his time turning the pages of his books instead of securing the server. As one of our trusted operatives, surely you can root the server and show Jack that he should stop laughing at cat memes during company hours? Login credentials are `jack:jack`, and the flag is in `/dev/sdb`. Note: This challenge can be solved independently of Utility Pole: Revenge (Pt. 1), but solving part 1 would grant you access to the source code of the kernel module.",
+    "flag": "LNC25{I_7H1nK_1T5_t1m3_f07_J4Ck_t0_L37_3R_r1P!!}",
+    "port": 1337,
+    "discord": "kaligula_armblessed",
+    "service": "netcat",
+    "displayed_description": "ROP LLC.'s new data center is managed by sysadmin Jack, who spends all of his time turning the pages of his books instead of securing the server. As one of our trusted operatives, surely you can root the server and show Jack that he should stop laughing at cat memes during company hours? Login credentials are `jack:jack`, and the flag is in `/dev/sdb`. Note: This challenge can be solved independently of Utility Pole: Revenge (Pt. 1), but solving part 1 would grant you access to the source code of the kernel module.\n\n`nc chal1.lagncra.sh 8054`\n\n`nc chal2.lagncra.sh 8054`"
+}

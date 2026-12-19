@@ -1,0 +1,9 @@
+{
+    "name": "Ham",
+    "author": "Syn Kit",
+    "category": "crypto",
+    "difficulty": "medium",
+    "description": "Man... I forgot my email password again... I swore wrote it down somewhere and encrypted the file with XOR, but alas I forgot BOTH my password and key...\nNote: The key and the encrypted text is ASCII readable. The key contains the partial flag.",
+    "discord": "elphabetsoop",
+    "flag": "LNC25{extr4X0Rd1n4ry_h4mm3r_71m3_b5p9t0}"
+}

@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-osint-010
+name: 'Utility Pole: Revenge (Pt. 1)'
+slug: 010-utility-pole-revenge-pt-1
+original_name: 'Utility Pole: Revenge (Pt. 1)'
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: osint
+original_category: osint
+description: ROP LLC. has attracted spies ever since our website became popular... too popular. Now all communications must be guarded. Do you know enough about utility poles to pinpoint 10 locations and pass the security check? Make haste, for if you manage to bypass the security check before the next wave, our CISO will grant you early access to our newest data center, as well as crucial company secrets that would aid your journey.
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: Lambda
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/osint/utilitypole_revenge
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

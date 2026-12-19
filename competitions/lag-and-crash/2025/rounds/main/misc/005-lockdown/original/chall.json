@@ -1,0 +1,12 @@
+{
+    "name": "lockdown",
+    "author": "kairostay",
+    "category": "misc",
+    "difficulty": "medium",
+    "description": "i've opened a variable shop, where everything is free (including flags)!",
+    "discord": "kairostay",
+    "flag": "LNC25{l0ckd0wn_15_l1f73d_n0w!}",
+    "port": 1337,
+    "service": "netcat",
+    "displayed_description": "i've opened a variable shop, where everything is free (including flags)!\n\n`nc chal1.lagncra.sh 8654`\n\n`nc chal2.lagncra.sh 8654`"
+}

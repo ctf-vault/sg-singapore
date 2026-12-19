@@ -1,0 +1,12 @@
+{
+    "name": "rop and roll",
+    "author": "callum",
+    "category": "pwn",
+    "difficulty": "easy",
+    "description": "whats your fav band !!!",
+    "discord": "callum.exe",
+    "flag": "LNC25{oP_l0v3s_gr33n_d4Y_aktu4lly}",
+    "port": 1337,
+    "service": "netcat",
+    "displayed_description": "whats your fav band !!!\n\n`nc chal1.lagncra.sh 8997`\n\n`nc chal2.lagncra.sh 8997`"
+}

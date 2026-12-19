@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-misc-005
+name: Mockingjay Embeds
+slug: 005-mockingjay-embeds
+original_name: Mockingjay Embeds
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: misc
+original_category: misc
+description: A cryptic database leak has emerged from the deep realms of Panem, revealing the texts of the Hunger Games saga hidden within the fabric of a higher dimension. Rumours hint at the use of a certain bge-small-en-v1.5 model crafted by an organization known to outsiders as BAAI. This model has embedded the saga's words into a multidimensional space, where ideas are not bound by pages or paragraphs, but exist in proximity to each other, measured by cosine similarity. However... stringent security measures left my efforts fruitless. Perhaps you could have a try at it... indirectly...
+difficulty:
+  value: medium
+  source: organizer
+tags: []
+authors:
+- name: Kairos
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/misc/Mockingjay Embeds
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

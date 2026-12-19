@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-rev-001
+name: L1N3
+slug: 001-l1n3
+original_name: L1N3
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: rev
+original_category: re
+description: With the recent rise of hacker group L1N3, they have released a binary for recruitment targetting potential candidates to fill their ranks! Can you deduce the password and sneak in as a mole in their ranks?
+difficulty:
+  value: Hard
+  source: organizer
+tags: []
+authors:
+- name: Warri
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/re/L1N3
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

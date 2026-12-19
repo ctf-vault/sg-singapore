@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-pwn-002
+name: feedback-form
+slug: 002-feedback-form
+original_name: feedback-form
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: Please give us a 5-star rating!
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: Lucas
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/pwn/feedback-form
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,12 @@
+{
+    "name": "unhappy-refrain",
+    "author": "cf",
+    "category": "misc",
+    "difficulty": "insane",
+    "description": "jail for one thousand years!\n(the goal is to execute /app/getflag)",
+    "discord": "dustcovers",
+    "flag": "LNC25{its time you learned how to write your own pickles, son...}",
+    "port": 1337,
+    "service": "netcat",
+    "displayed_description": "jail for one thousand years!\n(the goal is to execute /app/getflag)\n\n`nc chal1.lagncra.sh 8838`\n\n`nc chal2.lagncra.sh 8838`"
+}

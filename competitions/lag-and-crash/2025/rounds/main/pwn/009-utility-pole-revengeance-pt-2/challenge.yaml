@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-pwn-009
+name: 'Utility Pole: Revengeance (Pt. 2)'
+slug: 009-utility-pole-revengeance-pt-2
+original_name: 'Utility Pole: Revengeance (Pt. 2)'
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: 'ROP LLC.''s new data center is managed by sysadmin Jack, who spends all of his time turning the pages of his books instead of securing the server. As one of our trusted operatives, surely you can root the server and show Jack that he should stop laughing at cat memes during company hours? Login credentials are `jack:jack`, and the flag is in `/dev/sdb`. Note: This challenge can be solved independently of Utility Pole: Revenge (Pt. 1), but solving part 1 would grant you access to the source code of the kernel module.'
+difficulty:
+  value: insane
+  source: organizer
+tags: []
+authors:
+- name: Kaligula
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/pwn/utilitypole_revengeance
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

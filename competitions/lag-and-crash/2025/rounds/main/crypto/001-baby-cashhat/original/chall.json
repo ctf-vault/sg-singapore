@@ -1,0 +1,9 @@
+{
+    "name": "Baby CashHat",
+    "author": "callum",
+    "category": "crypto",
+    "difficulty": "easy",
+    "description": "i heard password hashes can be cracked...that's why i've decided to hash my password with 16 different algorithms!",
+    "discord": "callum.exe",
+    "flag": "LNC25{h0w_m4ny_c4t5_c4n_y0_h45h}"
+}

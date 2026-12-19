@@ -1,0 +1,12 @@
+{
+    "name": "my_second_lfsr",
+    "author": "warriii",
+    "category": "crypto",
+    "difficulty": "hard",
+    "description": "Revamped my previous implementation. This time it now supports an encryption and random function! :D",
+    "discord": "warriii",
+    "flag": "LNC25{l1n34r1ty_abu53_15_s0_much_fun}",
+    "port": 20002,
+    "service": "netcat",
+    "displayed_description": "Revamped my previous implementation. This time it now supports an encryption and random function! :D\n\n`nc chal1.lagncra.sh 8377`\n\n`nc chal2.lagncra.sh 8377`"
+}

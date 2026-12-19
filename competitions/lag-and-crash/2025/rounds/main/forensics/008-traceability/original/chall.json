@@ -1,0 +1,9 @@
+{
+    "name": "traceability",
+    "author": "kairos",
+    "category": "forensics",
+    "difficulty": "easy",
+    "description": "a picture speaks a thousand words, but what about metadata?",
+    "discord": "kairostay",
+    "flag": "LNC25{0n3_t00_m4ny_w0rd5_0h_n0...}"
+}

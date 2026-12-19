@@ -1,0 +1,59 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-forensics-006
+name: Memory Loss
+slug: 006-memory-loss
+original_name: Memory Loss
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: 'The whispers of the past are good reminders of what we''ve lost. Where do broken hearts and lost memories go?
+
+
+  Mirror1: https://1drv.ms/f/c/b4d1432d4d88f768/EpSq5cSWJnZGgb86km6wYT8B151N1gf6WLVjmuNbRxAn4A?e=hnK30K
+
+
+  Mirror 2: https://1drv.ms/f/c/b4d1432d4d88f768/EjyuBfvpvANAn2uYqlKoLAkBqiqEbGzmyEQHgqZkgPvavA?e=aTrebg
+
+
+  Mirror 3: https://drive.google.com/file/d/15lVONSC16bLSPomWDW_p1pvjz90BYUgK/view?usp=sharing'
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: Callum
+  team: null
+- name: Kairos
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/forensics/memory-loss
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

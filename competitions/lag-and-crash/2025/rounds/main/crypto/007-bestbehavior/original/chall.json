@@ -1,0 +1,12 @@
+{
+    "name": "bestbehavior",
+    "author": "cf",
+    "category": "crypto",
+    "difficulty": "hard",
+    "description": "TURN YOUR BACK ON FACTOR NATURE",
+    "discord": "dustcovers",
+    "flag": "LNC25{aroomwherethelightswontfindyou}",
+    "port": 20010,
+    "service": "netcat",
+    "displayed_description": "TURN YOUR BACK ON FACTOR NATURE\n\n`nc chal1.lagncra.sh 8586`\n\n`nc chal2.lagncra.sh 8586`"
+}

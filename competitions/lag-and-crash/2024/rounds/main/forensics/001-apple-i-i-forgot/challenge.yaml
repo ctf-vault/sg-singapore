@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-forensics-001
+name: 'Apple I: I forgot'
+slug: 001-apple-i-i-forgot
+original_name: 'Apple I: I forgot'
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: 'I JUST set up my new macbook today and can''t believe I already forgot my password. I got a snapshot of my machine maybe you can help me: https://drive.google.com/file/d/1reKg3KF8aZJzHXPBQXOZnawhMy238vMx/view?usp=sharing'
+difficulty:
+  value: Hard
+  source: organizer
+tags: []
+authors:
+- name: Carl Voller
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/forensics/Apple I I forgor
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

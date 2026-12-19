@@ -1,0 +1,12 @@
+{
+    "name": "Flag In The Haystack",
+    "author": "CSIT",
+    "category": "pwn",
+    "difficulty": "hard",
+    "description": "Welcome to the Haystack! A secure storage facility for very important things. Rumour has it that a priceless artifact is stowed away in its depths. Can you find it?",
+    "discord": "flaming_firefly",
+    "flag": "LNC25{d1G_d3Ep_t0_f1nd_@_h|Dd3n_TRe5Ur3_^.^}",
+    "port": 21069,
+    "service": "netcat",
+    "displayed_description": "Welcome to the Haystack! A secure storage facility for very important things. Rumour has it that a priceless artifact is stowed away in its depths. Can you find it?\n\n`nc chal1.lagncra.sh 8137`\n\n`nc chal2.lagncra.sh 8137`"
+}

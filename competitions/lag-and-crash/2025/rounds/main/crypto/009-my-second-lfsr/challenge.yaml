@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-crypto-009
+name: my_second_lfsr
+slug: 009-my-second-lfsr
+original_name: my_second_lfsr
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: Revamped my previous implementation. This time it now supports an encryption and random function! :D
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: warriii
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/crypto/my_second_lfsr
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

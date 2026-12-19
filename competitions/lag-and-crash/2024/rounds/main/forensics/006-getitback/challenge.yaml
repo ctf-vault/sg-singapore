@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-forensics-006
+name: GetItBack
+slug: 006-getitback
+original_name: GetItBack
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: Eval was working on his major assignment report to submit to his teacher when suddenly his computer shut down unexpectedly due to a power outage, and he hadn't saved the report even once. However, instead of starting a new report, Eval chose to spend 4 hours trying to recover the original report from the crash dump file, but ultimately failed. Eval really needs help.
+difficulty:
+  value: Medium
+  source: organizer
+tags: []
+authors:
+- name: n00bth3b0x
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/forensics/GetItBack
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

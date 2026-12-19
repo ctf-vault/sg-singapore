@@ -1,0 +1,19 @@
+{
+    "name": "two-tones",
+    "author": "Kairos",
+    "category": "forensics",
+    "difficulty": "medium",
+    "description": "These dial tones are driving me insane! Maybe a cryptic message lies within them. Note: Wrap the flag in LNC25{}",
+    "discord": "kairostay",
+    "flag": "LNC25{callmebacktonight}",
+    "hints": [
+        {
+            "cost": 50,
+            "description": "Ever heard of DTMF?"
+        },
+        {
+            "cost": 200,
+            "description": "Fix up the errors in the decoded message. Find the delimiter to help you!"
+        }
+    ]
+}

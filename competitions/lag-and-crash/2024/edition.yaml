@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: lag-and-crash-2024
+competition_id: lag-and-crash
+year: 2024
+name: Lag and Crash 4.0
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: 51
+references:
+- title: Lag and Crash 4.0 challenge repository
+  url: https://github.com/Lag-and-Crash/2024
+  type: official_repository
+  accessed: '2026-12-14'
+- title: Lag and Crash 4.0 website (as referenced by repository)
+  url: https://lagncra.sh/
+  type: official_website
+  accessed: '2026-12-14'
+challenge_materials_imported: true
+notes: Edition imported from the official Lag-and-Crash/2024 challenge repository. The repository README identifies the event as Lag and Crash 4.0 with closed and open scoreboard divisions; challenge materials are archived here as a single main round because the source repository does not separate challenges by division or stage. Exact event dates were not confirmed from the repository.

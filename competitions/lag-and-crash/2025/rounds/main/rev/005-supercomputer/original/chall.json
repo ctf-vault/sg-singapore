@@ -1,0 +1,9 @@
+{
+    "name": "supercomputer",
+    "author": "Kairos",
+    "category": "re",
+    "difficulty": "easy",
+    "description": "I've built a benchmark test for me to identify supercomputers, and I'll give you a little prize if your computer passes the test!",
+    "discord": "kairostay",
+    "flag": "LNC25{w0w_c3rt1f13d_r3v_3ng1n33r}"
+}

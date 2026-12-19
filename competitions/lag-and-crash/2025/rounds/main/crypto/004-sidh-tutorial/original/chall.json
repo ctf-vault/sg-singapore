@@ -1,0 +1,12 @@
+{
+    "name": "SIDH_Tutorial",
+    "author": "warri",
+    "category": "crypto",
+    "difficulty": "insane",
+    "description": "I was told to make LNC ctf accessible to local teams. So here's a mini-tutorial on SIDH :3",
+    "discord": "warri",
+    "flag": "LNC25{n0w_try_Wintertime_fr0m_maltactf!}",
+    "port": 20001,
+    "service": "netcat",
+    "displayed_description": "I was told to make LNC ctf accessible to local teams. So here's a mini-tutorial on SIDH :3\n\n`nc chal1.lagncra.sh 8424`\n\n`nc chal2.lagncra.sh 8424`"
+}

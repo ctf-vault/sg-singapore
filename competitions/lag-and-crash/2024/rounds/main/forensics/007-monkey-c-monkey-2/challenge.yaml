@@ -1,0 +1,56 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-forensics-007
+name: monkey_C_monkey_2
+slug: 007-monkey-c-monkey-2
+original_name: monkey_C_monkey_2
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: 'An APT group, known as "monkey-C-monkey-2", has targeted our company and successfully launched a ransomware operation on one of our employees. We have managed to recover a stageless binary that was dropped onto our server, as well as a network capture of the attack.
+
+
+  Unfortunately, we were unable to locate any identify the malicious traffic in the network capture and have made little progress in decrypting our files. However, our threat intelligence tells us that this group is known to use a concept known as Malleable C2, which allows them to disguise their network traffic as legitimate traffic.
+
+
+  Could you help us find out how to decrypt our files?
+
+  '
+difficulty:
+  value: Medium
+  source: organizer
+tags: []
+authors:
+- name: gatari
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/forensics/Monkey_C_Monkey_2
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

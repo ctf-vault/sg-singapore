@@ -1,0 +1,9 @@
+{
+    "name": "Invoice",
+    "author": "johnd",
+    "category": "forensics",
+    "difficulty": "hard",
+    "description": "Do not enable macro!\npassword: infected",
+    "discord": "johnd",
+    "flag": "LNC25{4_c0ncr373_v3r510N_0f_P4r4d153}"
+}

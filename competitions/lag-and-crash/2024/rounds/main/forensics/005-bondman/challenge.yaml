@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-forensics-005
+name: Bondman
+slug: 005-bondman
+original_name: Bondman
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: Agent 07, Hanzo Hasashi here. I hope you are doing well. Vortex have been on my tails lately, disrupting my investigation. Can you help me finish up this investigation and find the evidence so we can bring justice to kkq34h47. Here are they files you need. All the best.
+difficulty:
+  value: Medium
+  source: organizer
+tags: []
+authors:
+- name: Alden
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/forensics/Bondman
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

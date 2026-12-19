@@ -1,0 +1,52 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-osint-003
+name: Nixie
+slug: 003-nixie
+original_name: Nixie
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: osint
+original_category: osint
+description: 'I obtained this image from Flickr in recently. Unfortunately, I lost the initial file which included metadata such as GPS information or hidden annotations in the image. I need to find the author who posted this photo on Flickr and find the artist name, GPS in the original photo
+
+  Flag format: LNC24{flag-GPSLat-GPSLong}
+
+  Example: Flag: this_is_flag, GPS Latitude: 1_18_35.193_N, GPS Longitude: 105_51_19.0794_E You should submit: LNC24{this_is_flag-1_18_35.193_N-105_51_19.0794_E}'
+difficulty:
+  value: Medium
+  source: organizer
+tags: []
+authors:
+- name: n00bth3b0x
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/osint/Nixie
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

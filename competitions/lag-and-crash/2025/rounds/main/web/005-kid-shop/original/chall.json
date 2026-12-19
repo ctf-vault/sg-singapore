@@ -1,0 +1,12 @@
+{
+    "name": "Kid Shop",
+    "author": "Baba",
+    "category": "web",
+    "difficulty": "medium",
+    "description": "Baba has done it. He's created a shop for kids. Come check it out!",
+    "discord": "badnamer1231",
+    "flag": "LNC25{0HnO_HOW_DId_YOu_6eT_MY_k1D5!!!}",
+    "port": 5000,
+    "service": "http",
+    "displayed_description": "Baba has done it. He's created a shop for kids. Come check it out!\n\n`http://chal1.lagncra.sh:8436/`\n\n`http://chal2.lagncra.sh:8436/`"
+}

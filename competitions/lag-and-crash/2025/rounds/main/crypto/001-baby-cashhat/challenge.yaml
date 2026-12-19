@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-crypto-001
+name: Baby CashHat
+slug: 001-baby-cashhat
+original_name: Baby CashHat
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: i heard password hashes can be cracked...that's why i've decided to hash my password with 16 different algorithms!
+difficulty:
+  value: easy
+  source: organizer
+tags: []
+authors:
+- name: callum
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/crypto/Baby-CashHat
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

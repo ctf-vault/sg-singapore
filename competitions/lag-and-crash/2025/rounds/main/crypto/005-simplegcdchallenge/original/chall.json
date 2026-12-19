@@ -1,0 +1,9 @@
+{
+    "name": "SimpleGCDChallenge",
+    "author": "warriii",
+    "category": "crypto",
+    "difficulty": "hard",
+    "description": "GCD can't be that hard, right?",
+    "discord": "warriii",
+    "flag": "LNC25{gcd?_nah_i'd_rather_LLL_than_to_find_a_math_0day_08fb23c7e8f192c5f8b6761fdbe7a8b7e394d8f2}"
+}

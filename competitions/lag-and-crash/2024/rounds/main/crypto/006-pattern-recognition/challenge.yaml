@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-crypto-006
+name: Pattern Recognition
+slug: 006-pattern-recognition
+original_name: Pattern Recognition
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: I've come up with my own encryption algorithm! The only way someone could break it is with some form of pattern recognition.
+difficulty:
+  value: Medium
+  source: organizer
+tags: []
+authors:
+- name: Andrew
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/crypto/Pattern Recognition
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-web-003
+name: Jenshin Impact
+slug: 003-jenshin-impact
+original_name: Jenshin Impact
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: "Baba has decided the best way to earn money is to sell his own game. He made this game called \"Jenshin Impact\" and its a totally original game that has nothing to do with any other game. The totally original gacha system, allows players to pool a random character. There's this super exclusive 5-moon character that you can win, but you need to win it 50 times to actually play the character. Oh and you have only 50 pulls to get it, so you better be lucky.\n\nNOTE: Please do not rely purely on RNG to solve this challenge. \n~ Baba"
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: Baba
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/web/jenshin
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

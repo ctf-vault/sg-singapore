@@ -1,0 +1,9 @@
+{
+    "name": "gremlin",
+    "author": "callum",
+    "category": "osint",
+    "difficulty": "medium",
+    "description": "i heard that my friend, aleks, recently escaped russia to avoid some conscription of 160 000 people that was happening in april to july of this year. i… i don’t want to be conscripted! find me the document please… :( extract the document's eo number and publication number. flag format: `LNC25{eonum_pubnum}` (e.g., `LNC25{134_2200202409030011}`",
+    "discord": "callum.exe",
+    "flag": "LNC25{187_0001202503310001}"
+}

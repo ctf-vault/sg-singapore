@@ -1,0 +1,15 @@
+{
+    "name": "eventful",
+    "author": "kairostay",
+    "category": "forensics",
+    "difficulty": "medium",
+    "description": "how did this fall through the cracks??? i guess sometimes the noisiest one is the stealthiest... anyway, you've got to help us. determine what data our attackers exfiltrated and I'LL give you a great reward! hurry up, your time is ticking.",
+    "discord": "kairostay",
+    "flag": "LNC25{att4ck3r_pm0_1cl_frfr}",
+    "hints": [
+        {
+            "description": "Start with the squid logs. Who is the noisiest?",
+            "cost": 100
+        }
+    ]
+}

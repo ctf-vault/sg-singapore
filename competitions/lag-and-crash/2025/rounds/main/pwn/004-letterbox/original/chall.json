@@ -1,0 +1,12 @@
+{
+    "name": "letterbox",
+    "author": "enxgmatic",
+    "category": "pwn",
+    "difficulty": "medium",
+    "description": "Welcome to our letter delivery service! Give us your letter and the destination, and we will send it!",
+    "discord": "enxgmatic",
+    "flag": "LNC25{r0p_oR_forM4t_str1ng5_1dk}",
+    "port": 5000,
+    "service": "netcat",
+    "displayed_description": "Welcome to our letter delivery service! Give us your letter and the destination, and we will send it!\n\n`nc chal1.lagncra.sh 8112`\n\n`nc chal2.lagncra.sh 8112`"
+}

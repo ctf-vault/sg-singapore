@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-web-004
+name: 'Jenshin Impact: REVENGE'
+slug: 004-jenshin-impact-revenge
+original_name: 'Jenshin Impact: REVENGE'
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: "Baba felt bad for everyone for making the previous challenge so hard he made an even harder version of it. Totally intentional definitely not a stupid baba mistake.\n\nAll hail the Baba \nAlso FYI the intended solution has nothing to do with timing attacks\n~ Baba"
+difficulty:
+  value: insane
+  source: organizer
+tags: []
+authors:
+- name: Baba
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/web/jenshin revenge
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

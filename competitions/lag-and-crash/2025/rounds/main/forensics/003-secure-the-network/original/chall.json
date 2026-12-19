@@ -1,0 +1,9 @@
+{
+    "name": "Secure The Network",
+    "author": "Ryo Soikutsu",
+    "category": "forensics",
+    "difficulty": "easy",
+    "description": "Our security subsystems detected some unusual traffic passing through our network, appearing to be a potential data exfiltration by malicious insiders. Analyze the network capture and figure out what the insiders are sending out",
+    "discord": "ryo_soikutsu30124",
+    "flag": "LNC25{Dn5_eXF1ltR4T1on_g0_bRRrr}"
+}

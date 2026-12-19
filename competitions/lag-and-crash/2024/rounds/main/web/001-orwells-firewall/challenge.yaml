@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2024-main-web-001
+name: Orwell's Firewall
+slug: 001-orwells-firewall
+original_name: Orwell's Firewall
+competition_id: lag-and-crash
+edition_year: 2024
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: A secret is hidden by the Big Brother. Can you find it?
+difficulty:
+  value: Easy
+  source: organizer
+tags: []
+authors:
+- name: Hu Bowen
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2024
+  commit: 86f5c799c025ab402badb67366efbdad9ba5757b
+  original_path: challenges/web/Orwells_Firewall
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

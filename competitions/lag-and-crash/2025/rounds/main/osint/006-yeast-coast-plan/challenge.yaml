@@ -1,0 +1,48 @@
+schema_version: '1.0'
+id: lag-and-crash-2025-main-osint-006
+name: Yeast Coast Plan
+slug: 006-yeast-coast-plan
+original_name: Yeast Coast Plan
+competition_id: lag-and-crash
+edition_year: 2025
+division_id: null
+round_id: main
+category: osint
+original_category: osint
+description: Gastronomy Elections 2025 is coming up, but I've lost my secret recipe to win all the voters' hearts and stomachs. Campaign manager, help me find my Yeast Coast Plan!!
+difficulty:
+  value: medium
+  source: organizer
+tags: []
+authors:
+- name: Lambda
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/Lag-and-Crash/2025-public
+  commit: 157d34164ba86d15a4f01f37886c6f4a80ad1728
+  original_path: challenges/osint/Yeast Coast Plan
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

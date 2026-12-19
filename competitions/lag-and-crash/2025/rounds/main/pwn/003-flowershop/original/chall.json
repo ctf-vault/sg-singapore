@@ -1,0 +1,12 @@
+{
+    "name": "flowershop",
+    "author": "callum",
+    "category": "pwn",
+    "difficulty": "easy",
+    "description": "hi! what's your name? what kind of flowers do you fancy?",
+    "discord": "callum.exe",
+    "flag": "LNC25{w3lc0m3_2_b4by_b0f}",
+    "port": 1337,
+    "service": "netcat",
+    "displayed_description": "hi! what's your name? what kind of flowers do you fancy?\n\n`nc chal1.lagncra.sh 8929`\n\n`nc chal2.lagncra.sh 8929`"
+}

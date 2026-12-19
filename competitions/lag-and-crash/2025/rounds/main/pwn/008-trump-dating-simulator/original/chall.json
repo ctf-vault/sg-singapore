@@ -1,0 +1,12 @@
+{
+    "name": "Trump Dating Simulator",
+    "author": "Lucas",
+    "category": "pwn",
+    "difficulty": "easy",
+    "description": "After Trump broke up with Elon Musk, he was left feeling so lonely. A loneliness that is so lonely, the people might even get tired of being lonely. So he took to Truth Social to find a new date. It's your chance to become the head of DOGE!",
+    "discord": "samuzora",
+    "flag": "LNC25{m4k3_alloca_gr8_ag4in}",
+    "port": 5000,
+    "service": "netcat",
+    "displayed_description": "After Trump broke up with Elon Musk, he was left feeling so lonely. A loneliness that is so lonely, the people might even get tired of being lonely. So he took to Truth Social to find a new date. It's your chance to become the head of DOGE!\n\n`nc chal1.lagncra.sh 8548`\n\n`nc chal2.lagncra.sh 8548`"
+}

@@ -1,0 +1,15 @@
+{
+    "name": "Link-182",
+    "author": "Syn Kit",
+    "category": "crypto",
+    "difficulty": "medium",
+    "description": "All the small things, true care, truth brings. One might think bigger is better, but does that mean it's always the best?",
+    "discord": "elphabetsoop",
+    "flag": "LNC25{b013H_Y0u4r3_4_w13n3r_W1nn3r}",
+    "hints": [
+        {
+            "cost": 100,
+            "description": "Factorisation will not help you directly"
+        }
+    ]
+}

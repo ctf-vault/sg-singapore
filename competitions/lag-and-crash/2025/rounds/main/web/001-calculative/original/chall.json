@@ -1,0 +1,12 @@
+{
+    "name": "calculative",
+    "author": "Syn Kit",
+    "category": "web",
+    "difficulty": "easy",
+    "description": "I made a little web app to help me with my math homework! It's pretty bare bones, but who would want to hack it right?",
+    "discord": "elphabetsoop",
+    "flag": "LNC25{5y573M_471C_f41Lur3}",
+    "port": 5555,
+    "service": "http",
+    "displayed_description": "I made a little web app to help me with my math homework! It's pretty bare bones, but who would want to hack it right?\n\n`http://chal1.lagncra.sh:8958/`\n\n`http://chal2.lagncra.sh:8958/`"
+}
