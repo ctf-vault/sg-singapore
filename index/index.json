@@ -1795,6 +1795,857 @@
       "editions": [
         {
           "divisions": [],
+          "name": "Lag and Crash 4.0",
+          "path": "competitions/lag-and-crash/2024",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-001",
+                  "name": "Backpacker",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/001-backpacker",
+                  "slug": "001-backpacker"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-002",
+                  "name": "Bit Collider",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/002-bit-collider",
+                  "slug": "002-bit-collider"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-003",
+                  "name": "Bubble Tea",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/003-bubble-tea",
+                  "slug": "003-bubble-tea"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-004",
+                  "name": "Caesar is so simple",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/004-caesar-is-so-simple",
+                  "slug": "004-caesar-is-so-simple"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-005",
+                  "name": "ECB Penguin",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/005-ecb-penguin",
+                  "slug": "005-ecb-penguin"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-006",
+                  "name": "Pattern Recognition",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/006-pattern-recognition",
+                  "slug": "006-pattern-recognition"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-007",
+                  "name": "Resistance Fighters",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/007-resistance-fighters",
+                  "slug": "007-resistance-fighters"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-008",
+                  "name": "SimpleRSAChallenge",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/008-simplersachallenge",
+                  "slug": "008-simplersachallenge"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-009",
+                  "name": "Viva la Revolution!",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/009-viva-la-revolution",
+                  "slug": "009-viva-la-revolution"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2024-main-crypto-010",
+                  "name": "deserving employee",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/crypto/010-deserving-employee",
+                  "slug": "010-deserving-employee"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-001",
+                  "name": "Apple I: I forgot",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/001-apple-i-i-forgot",
+                  "slug": "001-apple-i-i-forgot"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-002",
+                  "name": "Apple II: Hackintosh",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/002-apple-ii-hackintosh",
+                  "slug": "002-apple-ii-hackintosh"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-003",
+                  "name": "Apple III: Catalyst",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/003-apple-iii-catalyst",
+                  "slug": "003-apple-iii-catalyst"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-004",
+                  "name": "Audiophile",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/004-audiophile",
+                  "slug": "004-audiophile"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-005",
+                  "name": "Bondman",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/005-bondman",
+                  "slug": "005-bondman"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-006",
+                  "name": "GetItBack",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/006-getitback",
+                  "slug": "006-getitback"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-007",
+                  "name": "monkey_C_monkey_2",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/007-monkey-c-monkey-2",
+                  "slug": "007-monkey-c-monkey-2"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-008",
+                  "name": "Nexioton",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/008-nexioton",
+                  "slug": "008-nexioton"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-009",
+                  "name": "Save Our Ship!",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/009-save-our-ship",
+                  "slug": "009-save-our-ship"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-010",
+                  "name": "Secret_Military_Zone",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/010-secret-military-zone",
+                  "slug": "010-secret-military-zone"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-011",
+                  "name": "SpillTheBeans",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/011-spillthebeans",
+                  "slug": "011-spillthebeans"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2024-main-forensics-012",
+                  "name": "The Elusive Red Herring",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/forensics/012-the-elusive-red-herring",
+                  "slug": "012-the-elusive-red-herring"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-001",
+                  "name": "Ferris Wheel",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/001-ferris-wheel",
+                  "slug": "001-ferris-wheel"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-002",
+                  "name": "Hardware Lockout 1",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/002-hardware-lockout-1",
+                  "slug": "002-hardware-lockout-1"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-003",
+                  "name": "Hardware Lockout 2",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/003-hardware-lockout-2",
+                  "slug": "003-hardware-lockout-2"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-004",
+                  "name": "Jacket",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/004-jacket",
+                  "slug": "004-jacket"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-005",
+                  "name": "Mockingjay Embeds",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/005-mockingjay-embeds",
+                  "slug": "005-mockingjay-embeds"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-006",
+                  "name": "Unknown Lingo",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/006-unknown-lingo",
+                  "slug": "006-unknown-lingo"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-007",
+                  "name": "Watch Your Step",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/007-watch-your-step",
+                  "slug": "007-watch-your-step"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2024-main-misc-008",
+                  "name": "WheelOfFortune",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/misc/008-wheeloffortune",
+                  "slug": "008-wheeloffortune"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2024-main-osint-001",
+                  "name": "Boblox",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/osint/001-boblox",
+                  "slug": "001-boblox"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2024-main-osint-002",
+                  "name": "Free Food",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/osint/002-free-food",
+                  "slug": "002-free-food"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2024-main-osint-003",
+                  "name": "Nixie",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/osint/003-nixie",
+                  "slug": "003-nixie"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2024-main-pwn-001",
+                  "name": "Cheminventory",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/pwn/001-cheminventory",
+                  "slug": "001-cheminventory"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2024-main-pwn-002",
+                  "name": "CtfChallengeHub",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/pwn/002-ctfchallengehub",
+                  "slug": "002-ctfchallengehub"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2024-main-pwn-003",
+                  "name": "InversXin",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/pwn/003-inversxin",
+                  "slug": "003-inversxin"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2024-main-pwn-004",
+                  "name": "Lucky Plaza",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/pwn/004-lucky-plaza",
+                  "slug": "004-lucky-plaza"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2024-main-pwn-005",
+                  "name": "Poisoned",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/pwn/005-poisoned",
+                  "slug": "005-poisoned"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2024-main-pwn-006",
+                  "name": "Welcome2Pwn!",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/pwn/006-welcome2pwn",
+                  "slug": "006-welcome2pwn"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2024-main-rev-001",
+                  "name": "L1N3",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/rev/001-l1n3",
+                  "slug": "001-l1n3"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2024-main-rev-002",
+                  "name": "Wabbit",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/rev/002-wabbit",
+                  "slug": "002-wabbit"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2024-main-rev-003",
+                  "name": "WhAES4Word",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/rev/003-whaes4word",
+                  "slug": "003-whaes4word"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2024-main-rev-004",
+                  "name": "dispy",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/rev/004-dispy",
+                  "slug": "004-dispy"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2024-main-rev-005",
+                  "name": "lonely",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/rev/005-lonely",
+                  "slug": "005-lonely"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2024-main-rev-006",
+                  "name": "pyre_1",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/rev/006-pyre-1",
+                  "slug": "006-pyre-1"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2024-main-rev-007",
+                  "name": "pyre_2",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/rev/007-pyre-2",
+                  "slug": "007-pyre-2"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2024-main-web-001",
+                  "name": "Orwell's Firewall",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/web/001-orwells-firewall",
+                  "slug": "001-orwells-firewall"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2024-main-web-002",
+                  "name": "Post It",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/web/002-post-it",
+                  "slug": "002-post-it"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2024-main-web-003",
+                  "name": "Rusty Bot",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/web/003-rusty-bot",
+                  "slug": "003-rusty-bot"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2024-main-web-004",
+                  "name": "SystemR3Wr1t3",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/web/004-systemr3wr1t3",
+                  "slug": "004-systemr3wr1t3"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2024-main-web-005",
+                  "name": "This_WEB_Too_Simple",
+                  "path": "competitions/lag-and-crash/2024/rounds/main/web/005-this-web-too-simple",
+                  "slug": "005-this-web-too-simple"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/lag-and-crash/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Lag and Crash 5.0",
+          "path": "competitions/lag-and-crash/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-001",
+                  "name": "Baby CashHat",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/001-baby-cashhat",
+                  "slug": "001-baby-cashhat"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-002",
+                  "name": "Ham",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/002-ham",
+                  "slug": "002-ham"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-003",
+                  "name": "Link-182",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/003-link-182",
+                  "slug": "003-link-182"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-004",
+                  "name": "SIDH_Tutorial",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/004-sidh-tutorial",
+                  "slug": "004-sidh-tutorial"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-005",
+                  "name": "SimpleGCDChallenge",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/005-simplegcdchallenge",
+                  "slug": "005-simplegcdchallenge"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-006",
+                  "name": "aliens invasion",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/006-aliens-invasion",
+                  "slug": "006-aliens-invasion"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-007",
+                  "name": "bestbehavior",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/007-bestbehavior",
+                  "slug": "007-bestbehavior"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-008",
+                  "name": "my_first_lfsr",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/008-my-first-lfsr",
+                  "slug": "008-my-first-lfsr"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-009",
+                  "name": "my_second_lfsr",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/009-my-second-lfsr",
+                  "slug": "009-my-second-lfsr"
+                },
+                {
+                  "category": "crypto",
+                  "id": "lag-and-crash-2025-main-crypto-010",
+                  "name": "Quantum Conundrum",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/crypto/010-quantum-conundrum",
+                  "slug": "010-quantum-conundrum"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-001",
+                  "name": "Invoice",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/001-invoice",
+                  "slug": "001-invoice"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-002",
+                  "name": "Pelwersoul",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/002-pelwersoul",
+                  "slug": "002-pelwersoul"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-003",
+                  "name": "Secure The Network",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/003-secure-the-network",
+                  "slug": "003-secure-the-network"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-004",
+                  "name": "cursed",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/004-cursed",
+                  "slug": "004-cursed"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-005",
+                  "name": "eventful",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/005-eventful",
+                  "slug": "005-eventful"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-006",
+                  "name": "Memory Loss",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/006-memory-loss",
+                  "slug": "006-memory-loss"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-007",
+                  "name": "teto-territory",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/007-teto-territory",
+                  "slug": "007-teto-territory"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-008",
+                  "name": "traceability",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/008-traceability",
+                  "slug": "008-traceability"
+                },
+                {
+                  "category": "forensics",
+                  "id": "lag-and-crash-2025-main-forensics-009",
+                  "name": "two-tones",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/forensics/009-two-tones",
+                  "slug": "009-two-tones"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-001",
+                  "name": "Adventure Time!",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/001-adventure-time",
+                  "slug": "001-adventure-time"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-002",
+                  "name": "World Marshal Web",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/002-world-marshal-web",
+                  "slug": "002-world-marshal-web"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-003",
+                  "name": "differentiability is all you need",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/003-differentiability-is-all-you-need",
+                  "slug": "003-differentiability-is-all-you-need"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-004",
+                  "name": "ligma nuts",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/004-ligma-nuts",
+                  "slug": "004-ligma-nuts"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-005",
+                  "name": "lockdown",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/005-lockdown",
+                  "slug": "005-lockdown"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-006",
+                  "name": "Mappin' it out",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/006-mappin-it-out",
+                  "slug": "006-mappin-it-out"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-007",
+                  "name": "pixels",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/007-pixels",
+                  "slug": "007-pixels"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-008",
+                  "name": "quickmaf",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/008-quickmaf",
+                  "slug": "008-quickmaf"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-009",
+                  "name": "touch grass",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/009-touch-grass",
+                  "slug": "009-touch-grass"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-010",
+                  "name": "unhappy-refrain",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/010-unhappy-refrain",
+                  "slug": "010-unhappy-refrain"
+                },
+                {
+                  "category": "misc",
+                  "id": "lag-and-crash-2025-main-misc-011",
+                  "name": "Zero Width",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/misc/011-zero-width",
+                  "slug": "011-zero-width"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-001",
+                  "name": "Big Ass Birds",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/001-big-ass-birds",
+                  "slug": "001-big-ass-birds"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-002",
+                  "name": "Duck Duck Goose",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/002-duck-duck-goose",
+                  "slug": "002-duck-duck-goose"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-003",
+                  "name": "YOU ep1",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/003-you-ep1",
+                  "slug": "003-you-ep1"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-004",
+                  "name": "YOU ep2",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/004-you-ep2",
+                  "slug": "004-you-ep2"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-005",
+                  "name": "YOU ep3",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/005-you-ep3",
+                  "slug": "005-you-ep3"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-006",
+                  "name": "Yeast Coast Plan",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/006-yeast-coast-plan",
+                  "slug": "006-yeast-coast-plan"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-007",
+                  "name": "dontfindme",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/007-dontfindme",
+                  "slug": "007-dontfindme"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-008",
+                  "name": "gremlin",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/008-gremlin",
+                  "slug": "008-gremlin"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-009",
+                  "name": "trackstar",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/009-trackstar",
+                  "slug": "009-trackstar"
+                },
+                {
+                  "category": "osint",
+                  "id": "lag-and-crash-2025-main-osint-010",
+                  "name": "Utility Pole: Revenge (Pt. 1)",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/osint/010-utility-pole-revenge-pt-1",
+                  "slug": "010-utility-pole-revenge-pt-1"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-001",
+                  "name": "Flag In The Haystack",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/001-flag-in-the-haystack",
+                  "slug": "001-flag-in-the-haystack"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-002",
+                  "name": "feedback-form",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/002-feedback-form",
+                  "slug": "002-feedback-form"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-003",
+                  "name": "flowershop",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/003-flowershop",
+                  "slug": "003-flowershop"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-004",
+                  "name": "letterbox",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/004-letterbox",
+                  "slug": "004-letterbox"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-005",
+                  "name": "Notepad",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/005-notepad",
+                  "slug": "005-notepad"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-006",
+                  "name": "Notepad Revenge",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/006-notepad-revenge",
+                  "slug": "006-notepad-revenge"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-007",
+                  "name": "rop and roll",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/007-rop-and-roll",
+                  "slug": "007-rop-and-roll"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-008",
+                  "name": "Trump Dating Simulator",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/008-trump-dating-simulator",
+                  "slug": "008-trump-dating-simulator"
+                },
+                {
+                  "category": "pwn",
+                  "id": "lag-and-crash-2025-main-pwn-009",
+                  "name": "Utility Pole: Revengeance (Pt. 2)",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/pwn/009-utility-pole-revengeance-pt-2",
+                  "slug": "009-utility-pole-revengeance-pt-2"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-001",
+                  "name": "ChooseOrDie",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/001-chooseordie",
+                  "slug": "001-chooseordie"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-002",
+                  "name": "crackme",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/002-crackme",
+                  "slug": "002-crackme"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-003",
+                  "name": "decompyleme",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/003-decompyleme",
+                  "slug": "003-decompyleme"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-004",
+                  "name": "Snake Game",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/004-snake-game",
+                  "slug": "004-snake-game"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-005",
+                  "name": "supercomputer",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/005-supercomputer",
+                  "slug": "005-supercomputer"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-006",
+                  "name": "symbolRev",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/006-symbolrev",
+                  "slug": "006-symbolrev"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-007",
+                  "name": "turbocharge",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/007-turbocharge",
+                  "slug": "007-turbocharge"
+                },
+                {
+                  "category": "rev",
+                  "id": "lag-and-crash-2025-main-rev-008",
+                  "name": "webwebweb",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/rev/008-webwebweb",
+                  "slug": "008-webwebweb"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-001",
+                  "name": "calculative",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/001-calculative",
+                  "slug": "001-calculative"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-002",
+                  "name": "every flag",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/002-every-flag",
+                  "slug": "002-every-flag"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-003",
+                  "name": "Jenshin Impact",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/003-jenshin-impact",
+                  "slug": "003-jenshin-impact"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-004",
+                  "name": "Jenshin Impact: REVENGE",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/004-jenshin-impact-revenge",
+                  "slug": "004-jenshin-impact-revenge"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-005",
+                  "name": "Kid Shop",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/005-kid-shop",
+                  "slug": "005-kid-shop"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-006",
+                  "name": "Multilingual Cache",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/006-multilingual-cache",
+                  "slug": "006-multilingual-cache"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-007",
+                  "name": "my-first-web",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/007-my-first-web",
+                  "slug": "007-my-first-web"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-008",
+                  "name": "ofs",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/008-ofs",
+                  "slug": "008-ofs"
+                },
+                {
+                  "category": "web",
+                  "id": "lag-and-crash-2025-main-web-009",
+                  "name": "secure notes",
+                  "path": "competitions/lag-and-crash/2025/rounds/main/web/009-secure-notes",
+                  "slug": "009-secure-notes"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/lag-and-crash/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
           "name": "Lag and Crash 2026",
           "path": "competitions/lag-and-crash/2026",
           "rounds": [

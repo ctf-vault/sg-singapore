@@ -364,6 +364,78 @@
       "organizer": "Interpoly",
       "url": "https://lagncra.sh/",
       "years": {
+        "2024": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 12,
+            "misc": 8,
+            "osint": 3,
+            "pwn": 6,
+            "rev": 7,
+            "web": 5
+          },
+          "challenge_count": 51,
+          "name": "Lag and Crash 4.0",
+          "refs": [
+            {
+              "title": "Lag and Crash 4.0 challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/Lag-and-Crash/2024"
+            },
+            {
+              "title": "Lag and Crash 4.0 website (as referenced by repository)",
+              "type": "official_website",
+              "url": "https://lagncra.sh/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 51,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/lag-and-crash/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 10,
+            "forensics": 9,
+            "misc": 11,
+            "osint": 10,
+            "pwn": 9,
+            "rev": 8,
+            "web": 9
+          },
+          "challenge_count": 66,
+          "name": "Lag and Crash 5.0",
+          "refs": [
+            {
+              "title": "Lag and Crash 5.0 public challenge repository",
+              "type": "official_repository",
+              "url": "https://github.com/Lag-and-Crash/2025-public"
+            },
+            {
+              "title": "Lag and Crash 5.0 website (as referenced by repository)",
+              "type": "official_website",
+              "url": "https://lagncra.sh"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 66,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/lag-and-crash/2025",
+          "status": "completed"
+        },
         "2026": {
           "archived": true,
           "category_counts": {
